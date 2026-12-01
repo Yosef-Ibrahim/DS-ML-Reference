@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- Secrets (never commit; see Projects/09) ----
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# ---- Model artifacts — regenerate with src/train.py ----
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# ---- Archives — every .zip here has already been extracted ----
+*.zip
+*.rar
+*.7z
+
+# ---- Large data files (link the dataset instead) ----
+Melbourne_housing_FULL.csv
+large_file.csv
+Projects/**/data/raw/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
