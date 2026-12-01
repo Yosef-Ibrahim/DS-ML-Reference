@@ -78,6 +78,11 @@ DS-ML-Reference/
 │       ├── 02-analysis-agent-chatbi/
 │       └── 03-deep-research-agent/
 ├── projects/                          # Cross-track project index
+│   ├── CURRICULUM.md                  # Track matrix, roles, gated prerequisites
+│   └── 01-titanic-survival/ … 10-ship-it-deployment/
+├── Learning Resources/                # Master course index, every link verified
+├── REVIEW.md                          # 100-point grading rubric
+├── SUBMISSION_TEMPLATE.md             # Copy into your project as README.md
 └── (original source drops removed after normalization)
 ```
 
@@ -203,6 +208,21 @@ Start from [`agentic-ai/overview.md`](./agentic-ai/overview.md), pick videos in
 [`agentic-ai/resources.md`](./agentic-ai/resources.md) (including Bakrianoo Mini-RAG),
 then work through [`agentic-ai/projects/`](./agentic-ai/projects/) Level 1 → 3 with
 [`agentic-ai/workflow.md`](./agentic-ai/workflow.md) for logging, Docker, and evaluation.
+
+## 6c. Learning resources, graded projects, and peer review
+
+Three files turn the curriculum into something a stranger can actually join:
+
+| File | What it gives you |
+|---|---|
+| [`Learning Resources/README.md`](<./Learning%20Resources/README.md>) | One master index of free courses, grouped §1–§11 (math, Python, SQL/EDA, ML, DL, GenAI, cloud, Docker, deployment). Every external link was fetched and checked; a *Gaps* table records what is still thin. |
+| [`projects/CURRICULUM.md`](./projects/CURRICULUM.md) | Ten end-to-end projects (Titanic → fraud → image ladder → Olist SQL → RAG → shipping a model) with the real dataset link, an A→Z phase plan, the evaluation protocol, **sourced reference results** to beat, and the band your score should land in. Each sheet opens with §0: the tracks it feeds, the roles involved, and the gated prerequisites. |
+| [`REVIEW.md`](./REVIEW.md) + [`SUBMISSION_TEMPLATE.md`](./SUBMISSION_TEMPLATE.md) | How a submitted project is graded: 100 points over eight axes, automatic deductions for leakage and dishonest metrics, and a band gate that checks your number against the reference table. Copy the template into your project as its `README.md`. |
+
+**The loop:** pick a project → check §0 prerequisites → build → record the number in
+`reports/results.md` → submit → get the score, the deduction (if any), and the one fix
+that matters most. `.gitignore` keeps model artifacts, archives, and secrets out of a
+submission so nothing inflated sneaks into the review.
 
 ## 7. File-format policy
 

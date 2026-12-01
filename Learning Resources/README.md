@@ -25,11 +25,11 @@ The topics build on each other. This is the order that avoids gaps:
 | 1 | **Math** — linear algebra, calculus, statistics, probability | [`Linear Algebra ITI/`](../Linear%20Algebra%20ITI), [`Statistics ITI/`](../Statistics%20ITI) | §1 |
 | 2 | **Python & Data Structures** | [`Libraries/`](../Libraries), [`Machine Learning and Deep Learning/Sessions/Python`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §2 |
 | 3 | **Git & GitHub** | (repo workflow — nothing in-tree yet) | §3 |
-| 4 | **Data Analysis** — EDA, visualisation, SQL, feature engineering | [`Data analysis using python/`](../Data%20analysis%20using%20python), [`Data Engineering/03-sql/`](../Data%20Engineering/03-sql) | §4 |
+| 4 | **Data Analysis** — EDA, visualisation, SQL, feature engineering | [`Data analysis using python/`](../Data%20analysis%20using%20python), [`Data Engineering/03-sql/`](../data-engineering/03-sql) | §4 |
 | 5 | **Machine Learning** | [`Machine learning ITI/`](../Machine%20learning%20ITI), [`Machine Learning and Deep Learning/Sessions/Machine Learning`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §5 |
 | 6 | **Deep Learning** | [`Machine Learning and Deep Learning/Sessions/Deep Learning`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §6 |
 | 7 | **Generative AI & LLMs** | (no folder yet — see *Gaps*) | §7 |
-| 8 | **Docker → Cloud → Deployment** | [`Data Engineering/`](../Data%20Engineering) | §8–§10 |
+| 8 | **Docker → Cloud → Deployment** | [`Data Engineering/`](../data-engineering) | §8–§10 |
 | — | **General channels** to keep in the background | all of the above | §11 |
 
 > Git (§3) is small and self-contained: it is safe to do it *between* §2 and §4, or as a side task while studying §2.
@@ -110,7 +110,7 @@ After these three, move to the library references: [`Libraries/NumPy`](../Librar
 | Type | Resource | Notes |
 |---|---|---|
 | 🎬🇪🇬 | **[Exploratory Data Analysis using Python](https://www.youtube.com/watch?v=KeVlGtU8Zjs)** — بالعربي Big Data | Pairs directly with [`EDA_Methods_Reference.md`](../Data%20analysis%20using%20python/Guides/EDA_Methods_Reference.md) and the [Medical Risk EDA](../Data%20analysis%20using%20python/Medical%20risk%20eda) case study. |
-| 🎬🇪🇬 | **[SQL for Data Analysis](https://www.youtube.com/watch?v=kb-_GbpH3sQ)** — بالعربي Big Data | Pairs with [`SQL_Reference.md`](../Data%20Engineering/03-sql/SQL_Reference.md). Watch after the data-modeling step. |
+| 🎬🇪🇬 | **[SQL for Data Analysis](https://www.youtube.com/watch?v=kb-_GbpH3sQ)** — بالعربي Big Data | Pairs with [`SQL_Reference.md`](../data-engineering/03-sql/SQL_Reference.md). Watch after the data-modeling step. |
 
 ### Feature engineering (the bridge into §5)
 
@@ -127,7 +127,7 @@ One video is not enough for SQL — these are the practice sets. Do SQLBolt imme
 | Type | Resource | Notes |
 |---|---|---|
 | 🧪🇬🇧 | **[SQLBolt](https://sqlbolt.com/)** | 18 interactive lessons with graded in-browser exercises (SQLite), no account needed. The best starting point. |
-| 🧪🇬🇧 | **[PostgreSQL Exercises](https://pgexercises.com/)** | 71 exercises on one realistic dataset, from basic `SELECT` up to window functions and recursive queries — the depth [`SQL_Reference.md`](../Data%20Engineering/03-sql/SQL_Reference.md) documents. |
+| 🧪🇬🇧 | **[PostgreSQL Exercises](https://pgexercises.com/)** | 71 exercises on one realistic dataset, from basic `SELECT` up to window functions and recursive queries — the depth [`SQL_Reference.md`](../data-engineering/03-sql/SQL_Reference.md) documents. |
 | 🧪🇬🇧 | **[sql-practice.com](https://www.sql-practice.com/)** | 69 problems over hospital and Northwind-style databases, SQLite in the browser, no signup. |
 | 🧪🇬🇧 | **[HackerRank — SQL](https://www.hackerrank.com/domains/sql)** | 58 graded challenges sorted by topic (basic select → joins → aggregation). Free account; good for measuring progress. |
 | 🧪🇬🇧 | **[DataLemur](https://datalemur.com/)** | Interview-style SQL questions (free tier) — the closest thing to what an analyst interview actually asks. |
