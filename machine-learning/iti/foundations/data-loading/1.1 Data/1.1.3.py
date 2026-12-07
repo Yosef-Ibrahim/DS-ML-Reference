@@ -1,18 +1,18 @@
 #Import Libraries
-from sklearn.datasets import load_boston
+from sklearn.datasets import fetch_california_housing
 #----------------------------------------------------
 
-#load boston data
+# Load California housing data
 
-BostonData = load_boston()
+housing = fetch_california_housing()
 
 #X Data
-X = BostonData.data
+X = housing.data
 print('X Data is \n' , X[:10])
 print('X shape is ' , X.shape)
-print('X Features are \n' , BostonData.feature_names)
+print('X Features are \n' , housing.feature_names)
 
 #y Data
-y = BostonData.target
+y = housing.target
 print('y Data is \n' , y[:10])
 print('y shape is ' , y.shape)
