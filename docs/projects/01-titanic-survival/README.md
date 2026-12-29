@@ -177,6 +177,27 @@ Compare your **CV** score to these, not your public LB score — the public set 
 
 ---
 
+## 7. Code (runnable)
+
+The pipeline that produced the numbers above lives in `src/`:
+
+| File | Purpose |
+|---|---|
+| `src/data.py` | Load `data/titanic.csv`, impute age/fare/embarked |
+| `src/features.py` | `family_size`, `is_alone`, and the sklearn preprocessing pipeline |
+| `src/train.py` | 5-fold CV for 3 models, trains the final forest, writes `reports/results.md` |
+| `src/evaluate.py` | Held-out confusion matrix and classification report |
+| `data/titanic.csv` | 891 rows (Kaggle source, public domain) |
+| `requirements.txt` | pandas, scikit-learn, numpy |
+
+```bash
+pip install -r requirements.txt
+python src/train.py      # writes reports/results.md and models/titanic.pkl
+python src/evaluate.py   # held-out confusion matrix
+```
+
+`models/titanic.pkl` is gitignored (regenerate with `train.py`).
+
 ## 7. Deliverables
 
 - [ ] `notebooks/01_eda.ipynb` — hypotheses + plots
