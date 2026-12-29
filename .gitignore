@@ -40,3 +40,15 @@ Thumbs.db
 
 # ---- MkDocs build output ----
 site/
+
+# Course archives (kept locally, not tracked)
+Linear Algebra ITI/
+
+# Course archives (kept locally, not tracked)
+Machine learning ITI/
+
+# Course archives (kept locally, not tracked)
+Machine Learning and Deep Learning/
+
+# Course archives (kept locally, not tracked)
+Statistics ITI/
