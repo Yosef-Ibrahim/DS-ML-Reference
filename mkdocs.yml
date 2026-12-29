@@ -1,0 +1,264 @@
+# DS-ML Reference - documentation site (MkDocs Material + GitHub Pages)
+# Build locally:  pip install -r requirements.txt  &&  mkdocs serve
+# Deploy:         push to main, .github/workflows/deploy.yml builds and publishes to Pages
+site_name: DS-ML Reference
+site_description: Data science, machine learning, data engineering and agentic AI notes, notebooks and projects.
+site_url: https://yosef-ibrahim.github.io/DS-ML-Reference/
+repo_url: https://github.com/Yosef-Ibrahim/DS-ML-Reference
+repo_name: Yosef-Ibrahim/DS-ML-Reference
+docs_dir: docs
+theme:
+  name: material
+  language: en
+  palette:
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+plugins:
+  - search:
+      lang: en
+  - mkdocs-jupyter:
+      include:
+        - '*.ipynb'
+      include_source: true
+      execute: false
+      ignore_h1_titles: false
+      show_input: true
+      no_input: false
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Home: index.md
+  - Repo files:
+      - 📋 REVIEW.md — how a submitted project gets graded: REVIEW.md
+      - '<Project #> — <Project name>': SUBMISSION_TEMPLATE.md
+  - Data analysis using python:
+      - Guides:
+          - 📊 Essential Data Visualization Techniques in EDA: Data analysis using python/Guides/Data_Visualization_Guide.md
+          - 🔎 Essential EDA Methods — A Practical Checklist: Data analysis using python/Guides/EDA_Methods_Reference.md
+      - Medical risk eda:
+          - 🩺 Medical Risk Factors — Exploratory Data Analysis (EDA): Data analysis using python/Medical risk eda/Medical_Risk_EDA.ipynb
+          - 🩺 Medical Risk Factors — Exploratory Data Analysis (EDA) (guide): Data analysis using python/Medical risk eda/Medical_Risk_EDA_Reference.md
+  - Learning Resources:
+      - 🎓 Learning Resources: Learning Resources/README.md
+  - Libraries:
+      - Matplotlib and Seaborn:
+          - 📊 Matplotlib & Seaborn Reference: Libraries/Matplotlib and Seaborn/Matplotlib_Seaborn.ipynb
+          - 📊 Matplotlib & Seaborn Reference — A Beginner-Friendly Guide: Libraries/Matplotlib and Seaborn/Matplotlib_Seaborn_Reference.md
+      - NumPy:
+          - 📘 NumPy Reference: Libraries/NumPy/NumPy.ipynb
+          - 📘 NumPy Reference — A Beginner-Friendly Guide: Libraries/NumPy/NumPy_Reference.md
+      - Pandas:
+          - 🐼 Pandas Reference: Libraries/Pandas/Pandas.ipynb
+          - 🐼 Pandas Reference — A Beginner-Friendly Guide: Libraries/Pandas/Pandas_Reference.md
+  - agentic-ai:
+      - Agentic AI Track: agentic-ai/README.md
+      - Agentic AI Overview: agentic-ai/overview.md
+      - Agentic AI Resources: agentic-ai/resources.md
+      - Practical Agentic AI Workflow: agentic-ai/workflow.md
+      - projects:
+          - Agentic AI Projects: agentic-ai/projects/README.md
+          - 01-rag-hr-assistant:
+              - 'PROJECT: RAG (HR ASSISTANT)': agentic-ai/projects/01-rag-hr-assistant/README.md
+          - 02-analysis-agent-chatbi:
+              - 'PROJECT: ANALYSIS AGENT (DATA INSIGHTS)': agentic-ai/projects/02-analysis-agent-chatbi/README.md
+          - 03-deep-research-agent:
+              - 'PROJECT: DEEP RESEARCH AGENT (MARKET OPPORTUNITIES)': agentic-ai/projects/03-deep-research-agent/README.md
+  - data-engineering:
+      - 🧭 Data Engineering Roadmap: data-engineering/Data_Engineering_Roadmap.md
+      - 01-fundamentals:
+          - 🏗️ Data Engineering — Fundamentals: data-engineering/01-fundamentals/DE_Fundamentals.md
+      - 02-data-modeling-and-databases:
+          - 🗄️ Data Modeling & Databases: data-engineering/02-data-modeling-and-databases/Data_Modeling_Databases.md
+      - 03-sql:
+          - 🗃️ SQL & RDBMS — A Complete Reference: data-engineering/03-sql/SQL_Reference.md
+      - 04-advanced-sql:
+          - ⚡ Advanced SQL for Data Engineers — Complete Reference: data-engineering/04-advanced-sql/Advanced_SQL.md
+          - ⚡ Advanced SQL for Data Engineers — Interactive Notebook: data-engineering/04-advanced-sql/Advanced_SQL_notebook.ipynb
+      - 05-python-fundamentals:
+          - 🐍 Python Fundamentals for Data Engineering — Complete Reference: data-engineering/05-python-fundamentals/Python_Fundamentals.md
+          - 🐍 Python Fundamentals — Interactive Notebook: data-engineering/05-python-fundamentals/Python_Fundamentals_notebook.ipynb
+      - 06-pandas:
+          - 🐼 Pandas Reference — Fundamentals of Data Manipulation: data-engineering/06-pandas/Pandas_Reference.md
+          - 🐼 Pandas Reference — Interactive Notebook: data-engineering/06-pandas/Pandas_Reference_notebook.ipynb
+      - 07-advanced-pandas:
+          - 🚀 Advanced Pandas — High-Performance Data Engineering Techniques: data-engineering/07-advanced-pandas/Advanced_Pandas.md
+          - 🚀 Advanced Pandas — Interactive Notebook: data-engineering/07-advanced-pandas/Advanced_Pandas_notebook.ipynb
+      - 08-visualization-matplotlib-seaborn:
+          - 📊 Data Visualization with Matplotlib & Seaborn — EDA & Visual Analytics Reference: data-engineering/08-visualization-matplotlib-seaborn/Matplotlib_Seaborn.md
+          - 📊 Data Visualization with Matplotlib & Seaborn — Interactive Notebook: data-engineering/08-visualization-matplotlib-seaborn/Matplotlib_Seaborn_notebook.ipynb
+      - 09-python-db-apis:
+          - 🔌 Python for Databases & REST APIs — Pipeline Connectivity Reference: data-engineering/09-python-db-apis/Python_DB_APIs.md
+          - 🔌 Python for Databases & REST APIs — Interactive Notebook: data-engineering/09-python-db-apis/Python_DB_APIs_notebook.ipynb
+      - 10-data-pipelines:
+          - 🔄 Data Pipelines & Workflow Orchestration — Architecture & Airflow Guide: data-engineering/10-data-pipelines/Data_Pipelines.md
+          - 🔄 Data Pipelines & Workflow Orchestration — Interactive Notebook: data-engineering/10-data-pipelines/Data_Pipelines_notebook.ipynb
+      - 11-apache-spark:
+          - ⚡ Apache Spark & PySpark — Distributed Big Data Processing Reference: data-engineering/11-apache-spark/Apache_Spark.md
+          - ⚡ Apache Spark & PySpark — Interactive Notebook: data-engineering/11-apache-spark/Apache_Spark_notebook.ipynb
+      - 12-cloud-foundations:
+          - ☁️ Cloud Foundations for Data Engineers — Architecture & Strategy Reference: data-engineering/12-cloud-foundations/Cloud_Foundations.md
+      - 13-azure-data-engineering:
+          - ☁️ Getting Started with Data Engineering on Azure — Practical Guide: data-engineering/13-azure-data-engineering/Azure_Data_Engineering.md
+      - 14-mlflow:
+          - 🧪 MLflow Workshops — Experiment Tracking, Models, and Promotion: data-engineering/14-mlflow/MLflow_Workshops.md
+          - 🧪 MLflow Workshops — Dependency-Safe Notebook: data-engineering/14-mlflow/MLflow_Workshops_notebook.ipynb
+      - 15-performance-tricks:
+          - ⚡ Data Engineering Performance Tricks — Measure, Reduce, Verify: data-engineering/15-performance-tricks/Performance_Tricks.md
+          - ⚡ Data Engineering Performance Tricks — Dependency-Safe Notebook: data-engineering/15-performance-tricks/Performance_Tricks_notebook.ipynb
+      - projects:
+          - Data Engineering Projects: data-engineering/projects/README.md
+          - 01-ecommerce-batch-etl:
+              - 01 — E-commerce Batch ETL: data-engineering/projects/01-ecommerce-batch-etl/README.md
+              - E-commerce batch ETL: data-engineering/projects/01-ecommerce-batch-etl/batch_etl.ipynb
+          - 02-realtime-fraud-detection:
+              - 02 — Realtime Fraud Detection: data-engineering/projects/02-realtime-fraud-detection/README.md
+              - Structured Streaming fraud detection: data-engineering/projects/02-realtime-fraud-detection/spark_fraud_detector.ipynb
+          - 03-cloud-lakehouse-medallion:
+              - 03 — Cloud Lakehouse Medallion: data-engineering/projects/03-cloud-lakehouse-medallion/README.md
+  - data-science:
+      - Data Science Foundations: data-science/README.md
+      - linear-algebra:
+          - Linear Algebra for Data Science: data-science/linear-algebra/README.md
+          - Linear Algebra ITI examples: data-science/linear-algebra/linear_algebra_examples.ipynb
+          - Linear Algebra Reference for Data Science: data-science/linear-algebra/Linear_Algebra_Reference.md
+      - statistics:
+          - Statistics for Data Science: data-science/statistics/README.md
+          - Statistics ITI examples: data-science/statistics/statistics_examples.ipynb
+          - Statistics Reference for Data Science: data-science/statistics/Statistics_Reference.md
+  - machine-learning:
+      - Machine Learning Track: machine-learning/README.md
+      - deep-learning:
+          - Deep Learning: machine-learning/deep-learning/README.md
+          - Deep Learning Overview: machine-learning/deep-learning/overview.md
+          - Practical Deep Learning Workflow: machine-learning/deep-learning/workflow.md
+          - ann:
+              - Artificial Neural Networks: machine-learning/deep-learning/ann/README.md
+              - notebooks:
+                  - ANN: machine-learning/deep-learning/ann/notebooks/ANN.ipynb
+                  - Deep Learning with Keras — Classification & Regression: machine-learning/deep-learning/ann/notebooks/Deep_Learning_Keras_Demo.ipynb
+                  - Iris Classification using Artificial Neural Network (ANN): machine-learning/deep-learning/ann/notebooks/Practice ANN.ipynb
+                  - Study ANN: machine-learning/deep-learning/ann/notebooks/Study ANN.ipynb
+          - cnn:
+              - Convolutional Neural Networks: machine-learning/deep-learning/cnn/README.md
+              - notebooks:
+                  - Convolutional Neural Networks — Hands-on Notebook: machine-learning/deep-learning/cnn/notebooks/cnn_session_source.ipynb
+      - iti:
+          - data:
+              - Datasets: machine-learning/iti/data/README.md
+          - evaluation:
+              - Evaluation and reliable delivery: machine-learning/iti/evaluation/README.md
+              - metrics:
+                  - Metrics reference: machine-learning/iti/evaluation/metrics/guide.md
+              - model-selection:
+                  - Model checking and hyperparameter search: machine-learning/iti/evaluation/model-selection/guide.md
+              - pipelines:
+                  - Pipelines and persistence: machine-learning/iti/evaluation/pipelines/guide.md
+          - examples:
+              - notebooks:
+                  - Data loading: machine-learning/iti/examples/notebooks/01_data_loading.ipynb
+                  - Linear regression: machine-learning/iti/examples/notebooks/02_linear_regression.ipynb
+                  - Logistic regression and confusion matrix: machine-learning/iti/examples/notebooks/03_logistic_regression.ipynb
+                  - Unsupervised learning addition: machine-learning/iti/examples/notebooks/04_unsupervised_basics.ipynb
+                  - Cross-validation and grid search: machine-learning/iti/examples/notebooks/05_model_selection.ipynb
+          - foundations:
+              - Foundations: machine-learning/iti/foundations/README.md
+              - data-loading:
+                  - Data loading and inspection: machine-learning/iti/foundations/data-loading/guide.md
+                  - 1.1 Data:
+                      - 1.1.1: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.1.ipynb
+                      - 1.1.2: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.2.ipynb
+                      - 1.1.3: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.3.ipynb
+                      - 1.1.4: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.4.ipynb
+                      - 1.1.5: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.5.ipynb
+                      - 1.1.6: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.6.ipynb
+                      - 1.1.7: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.7.ipynb
+                      - 1.1.8: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.8.ipynb
+                      - 1.1.9: machine-learning/iti/foundations/data-loading/1.1 Data/1.1.9.ipynb
+              - preprocessing:
+                  - Preprocessing guide: machine-learning/iti/foundations/preprocessing/README.md
+                  - data-cleaning:
+                      - 1.2 Data Cleaning:
+                          - 1.2.1: machine-learning/iti/foundations/preprocessing/data-cleaning/1.2 Data Cleaning/1.2.1.ipynb
+                          - 1.2.2: machine-learning/iti/foundations/preprocessing/data-cleaning/1.2 Data Cleaning/1.2.2.ipynb
+                          - 1.2.3: machine-learning/iti/foundations/preprocessing/data-cleaning/1.2 Data Cleaning/1.2.3.ipynb
+                          - 1.2.4: machine-learning/iti/foundations/preprocessing/data-cleaning/1.2 Data Cleaning/1.2.4.ipynb
+                          - 1.2.5: machine-learning/iti/foundations/preprocessing/data-cleaning/1.2 Data Cleaning/1.2.5.ipynb
+          - projects:
+              - Project workflow: machine-learning/iti/projects/README.md
+          - reference:
+              - Source index and mapping: machine-learning/iti/reference/SOURCE_INDEX.md
+              - source-materials:
+                  - Source materials and provenance: machine-learning/iti/reference/source-materials/README.md
+          - supervised:
+              - Supervised learning: machine-learning/iti/supervised/README.md
+              - linear-regression:
+                  - Linear regression: machine-learning/iti/supervised/linear-regression/guide.md
+              - logistic-regression:
+                  - Logistic regression: machine-learning/iti/supervised/logistic-regression/guide.md
+              - neural-networks:
+                  - Introductory neural networks: machine-learning/iti/supervised/neural-networks/guide.md
+          - unsupervised:
+              - Unsupervised learning roadmap: machine-learning/iti/unsupervised/README.md
+  - projects:
+      - Projects Index: projects/README.md
+      - 🛠️ Projects — multi-track, A to Z: projects/CURRICULUM.md
+      - 01-titanic-survival:
+          - '01 — Titanic: Who Survived?': projects/01-titanic-survival/README.md
+      - 02-house-prices-ames:
+          - '02 — House Prices: Advanced Regression (Ames)': projects/02-house-prices-ames/README.md
+      - 03-california-housing:
+          - 03 — California Housing (the canonical end-to-end project): projects/03-california-housing/README.md
+      - 04-telco-churn:
+          - 04 — Telco Customer Churn: projects/04-telco-churn/README.md
+      - 05-credit-card-fraud:
+          - 05 — Credit Card Fraud Detection: projects/05-credit-card-fraud/README.md
+      - 06-image-classification:
+          - '06 — Image Classification Ladder: MNIST → Fashion-MNIST → CIFAR-10': projects/06-image-classification/README.md
+      - 07-imdb-sentiment:
+          - 07 — IMDB Movie Review Sentiment: projects/07-imdb-sentiment/README.md
+      - 08-olist-sql-eda:
+          - '08 — Olist Brazilian E-Commerce: SQL + EDA': projects/08-olist-sql-eda/README.md
+      - 09-rag-llm-assistant:
+          - 09 — RAG LLM Assistant ("Ask My Docs"): projects/09-rag-llm-assistant/README.md
+      - 10-ship-it-deployment:
+          - '10 — Ship It: FastAPI + Docker': projects/10-ship-it-deployment/README.md

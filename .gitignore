@@ -37,3 +37,6 @@ Projects/**/data/raw/
 Thumbs.db
 .vscode/
 .idea/
+
+# ---- MkDocs build output ----
+site/
