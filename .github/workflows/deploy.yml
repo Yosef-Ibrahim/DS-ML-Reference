@@ -28,6 +28,9 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
+      - name: Check docs sync
+        run: python scripts/check_docs_sync.py
+
       - name: Install MkDocs
         run: pip install -r requirements.txt
 
