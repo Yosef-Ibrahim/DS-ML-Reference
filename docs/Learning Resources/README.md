@@ -23,13 +23,13 @@ The topics build on each other. This is the order that avoids gaps:
 | # | Stage | Repo folder it feeds | Start with |
 |---|---|---|---|
 | 1 | **Math** — linear algebra, calculus, statistics, probability | [`Linear Algebra ITI/`](../Linear%20Algebra%20ITI), [`Statistics ITI/`](../Statistics%20ITI) | §1 |
-| 2 | **Python & Data Structures** | [`Libraries/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Libraries), [`Machine Learning and Deep Learning/Sessions/Python`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §2 |
+| 2 | **Python & Data Structures** | [`Libraries/`](../Libraries), [`Machine Learning and Deep Learning/Sessions/Python`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §2 |
 | 3 | **Git & GitHub** | (repo workflow — nothing in-tree yet) | §3 |
-| 4 | **Data Analysis** — EDA, visualisation, SQL, feature engineering | [`Data analysis using python/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Data%20analysis%20using%20python), [`Data Engineering/03-sql/`](../data-engineering/03-sql/SQL_Reference.md) | §4 |
+| 4 | **Data Analysis** — EDA, visualisation, SQL, feature engineering | [`Data analysis using python/`](../Data%20analysis%20using%20python), [`Data Engineering/03-sql/`](../data-engineering/03-sql) | §4 |
 | 5 | **Machine Learning** | [`Machine learning ITI/`](../Machine%20learning%20ITI), [`Machine Learning and Deep Learning/Sessions/Machine Learning`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §5 |
 | 6 | **Deep Learning** | [`Machine Learning and Deep Learning/Sessions/Deep Learning`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §6 |
 | 7 | **Generative AI & LLMs** | (no folder yet — see *Gaps*) | §7 |
-| 8 | **Docker → Cloud → Deployment** | [`Data Engineering/`](../data-engineering/Data_Engineering_Roadmap.md) | §8–§10 |
+| 8 | **Docker → Cloud → Deployment** | [`Data Engineering/`](../data-engineering) | §8–§10 |
 | — | **General channels** to keep in the background | all of the above | §11 |
 
 > Git (§3) is small and self-contained: it is safe to do it *between* §2 and §4, or as a side task while studying §2.
@@ -71,7 +71,7 @@ The Khan playlists above give the theory. These take you to the point where you 
 | 🎬🇬🇧 | **[A/B Testing — Crash Course with Case Study](https://www.youtube.com/watch?v=KZe0C0Qq4p0)** — freeCodeCamp | The applied end-to-end: hypotheses and primary metric → sample size and power → pooled estimates, test statistics, p-values → full analysis in Python → a portfolio-style case study. |
 | 📺🇬🇧 | **[Statistics for Data Science](https://www.youtube.com/playlist?list=PLcQVY5V2UY4LF-eHg0tfTpWHhgpX9XF4S)** — Ryan & Matt Data Science | 48 short videos, each one concept implemented in NumPy/SciPy: distributions, PMF/PDF, confidence intervals, Pearson vs Spearman, kurtosis, sampling. Use it as the code companion to StatQuest's intuition. |
 
-Use this section before you touch thresholds and metrics in [project 04](../projects/04-telco-churn/README.md) and [project 05](../projects/05-credit-card-fraud/README.md), and before reading p-values in the [`Statistics ITI/`](../Statistics%20ITI) PDFs.
+Use this section before you touch thresholds and metrics in [project 04](../Projects/04-telco-churn/) and [project 05](../Projects/05-credit-card-fraud/), and before reading p-values in the [`Statistics ITI/`](../Statistics%20ITI) PDFs.
 
 ---
 
@@ -83,13 +83,13 @@ Use this section before you touch thresholds and metrics in [project 04](../proj
 | 🎬🇪🇬 | **[Python — The Basics, Part 2](https://www.youtube.com/watch?v=mlbe7Vxr7yA)** — بالعربي Big Data | Functions, data structures, files, comprehensions. |
 | 🎬🇪🇬 | **[Data Structures Full Course (5 h) — Python](https://www.youtube.com/watch?v=H-bJkwhOBDM)** — Tariq Elouzeh | Arrays, linked lists, stacks, queues, trees, hashing, complexity. |
 
-After these three, move to the library references: [`Libraries/NumPy`](../Libraries/NumPy/NumPy_Reference.md), [`Libraries/Pandas`](../Libraries/Pandas/Pandas_Reference.md), [`Libraries/Matplotlib and Seaborn`](../Libraries/Matplotlib%20and%20Seaborn/Matplotlib_Seaborn_Reference.md).
+After these three, move to the library references: [`Libraries/NumPy`](../Libraries/NumPy), [`Libraries/Pandas`](../Libraries/Pandas), [`Libraries/Matplotlib and Seaborn`](../Libraries/Matplotlib%20and%20Seaborn).
 
 ### Data libraries — NumPy, Pandas, Matplotlib, Seaborn
 
 | Type | Resource | Notes |
 |---|---|---|
-| 🎬🇬🇧 | **[Data Analysis with Python — Full Course](https://www.youtube.com/watch?v=r-uOLxNrNk8)** — freeCodeCamp | The one to start with: reading CSVs/SQL/Excel, NumPy arrays, Pandas DataFrames, Matplotlib + Seaborn, ending in a clean → visualise → report workflow. Ships its Jupyter notebooks, so run [`Libraries/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Libraries) alongside it. |
+| 🎬🇬🇧 | **[Data Analysis with Python — Full Course](https://www.youtube.com/watch?v=r-uOLxNrNk8)** — freeCodeCamp | The one to start with: reading CSVs/SQL/Excel, NumPy arrays, Pandas DataFrames, Matplotlib + Seaborn, ending in a clean → visualise → report workflow. Ships its Jupyter notebooks, so run [`Libraries/`](../Libraries) alongside it. |
 | 🎬🇬🇧 | **[Complete Python NumPy Tutorial](https://www.youtube.com/watch?v=GB9ByFAIAH4)** — Keith Galli | Arrays, indexing/slicing, math, broadcasting, statistics, reshaping — maps almost 1:1 onto [`NumPy_Reference.md`](../Libraries/NumPy/NumPy_Reference.md). |
 | 🎬🇬🇧 | **[Complete Python Pandas Data Science Tutorial (2025 edition)](https://www.youtube.com/watch?v=2uvysYbKdjM)** — Keith Galli | DataFrames, loading CSV/Excel/Parquet, filtering, groupby, merging, dates — the practical counterpart to [`Pandas_Reference.md`](../Libraries/Pandas/Pandas_Reference.md). |
 | 📺🇬🇧 | **[Data Analysis with Python — 6-part live course](https://www.youtube.com/playlist?list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ)** — freeCodeCamp | For a week-by-week pace: Python basics → functions/files → NumPy → Pandas → Matplotlib/Seaborn → an EDA case study. |
@@ -109,14 +109,14 @@ After these three, move to the library references: [`Libraries/NumPy`](../Librar
 
 | Type | Resource | Notes |
 |---|---|---|
-| 🎬🇪🇬 | **[Exploratory Data Analysis using Python](https://www.youtube.com/watch?v=KeVlGtU8Zjs)** — بالعربي Big Data | Pairs directly with [`EDA_Methods_Reference.md`](../Data%20analysis%20using%20python/Guides/EDA_Methods_Reference.md) and the [Medical Risk EDA](../Data%20analysis%20using%20python/Medical%20risk%20eda/Medical_Risk_EDA_Reference.md) case study. |
+| 🎬🇪🇬 | **[Exploratory Data Analysis using Python](https://www.youtube.com/watch?v=KeVlGtU8Zjs)** — بالعربي Big Data | Pairs directly with [`EDA_Methods_Reference.md`](../Data%20analysis%20using%20python/Guides/EDA_Methods_Reference.md) and the [Medical Risk EDA](../Data%20analysis%20using%20python/Medical%20risk%20eda) case study. |
 | 🎬🇪🇬 | **[SQL for Data Analysis](https://www.youtube.com/watch?v=kb-_GbpH3sQ)** — بالعربي Big Data | Pairs with [`SQL_Reference.md`](../data-engineering/03-sql/SQL_Reference.md). Watch after the data-modeling step. |
 
 ### Feature engineering (the bridge into §5)
 
 | Type | Resource | Notes |
 |---|---|---|
-| 📺 | **[Feature Engineering — 23 videos](https://www.youtube.com/playlist?list=PLKnIA16_RmvYXWH_E6PuVLLHHTWXwwDN7)** — CampusX | The systematic course: what feature engineering is → standardisation vs normalisation → ordinal/label/one-hot encoding → `ColumnTransformer` → pipelines → log/Box-Cox/Yeo-Johnson transforms → binning and discretisation. It ends exactly where [project 02](../projects/02-house-prices-ames/README.md) begins. |
+| 📺 | **[Feature Engineering — 23 videos](https://www.youtube.com/playlist?list=PLKnIA16_RmvYXWH_E6PuVLLHHTWXwwDN7)** — CampusX | The systematic course: what feature engineering is → standardisation vs normalisation → ordinal/label/one-hot encoding → `ColumnTransformer` → pipelines → log/Box-Cox/Yeo-Johnson transforms → binning and discretisation. It ends exactly where [project 02](../Projects/02-house-prices-ames/) begins. |
 | 📺 | **[Feature Engineering](https://www.youtube.com/playlist?list=PLZoTAELRMXVPwYGE2PXD3x0bfKnR0cJjN)** — Krish Naik | Encoding and scaling walkthroughs on house-price data — more example-driven than systematic; good as a second pass. |
 | 🧪🇬🇧 | **[Feature Engineering — Kaggle Learn (~5 h)](https://www.kaggle.com/learn/feature-engineering)** | Interactive and graded: mutual information, creating features with pandas, K-Means feature creation, PCA, target encoding. |
 
@@ -219,7 +219,7 @@ Everything above ends with a saved model. This section is what happens to it: tr
 
 | Type | Resource | Notes |
 |---|---|---|
-| 📺 | **[FastAPI for Machine Learning](https://www.youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ)** — CampusX | 13 videos written for this exact job: what an API is → FastAPI setup → path/query params → Pydantic validation → serving an ML model → improving the endpoint → Dockerising it. Follow it alongside [project 10](../projects/10-ship-it-deployment/README.md). |
+| 📺 | **[FastAPI for Machine Learning](https://www.youtube.com/playlist?list=PLKnIA16_RmvZ41tjbKB2ZnwchfniNsMuQ)** — CampusX | 13 videos written for this exact job: what an API is → FastAPI setup → path/query params → Pydantic validation → serving an ML model → improving the endpoint → Dockerising it. Follow it alongside [project 10](../Projects/10-ship-it-deployment/). |
 | 🎬🇬🇧 | **[Build a Machine Learning API with FastAPI & scikit-learn](https://www.youtube.com/watch?v=dmUtafXB5aw)** — Onur Baltaci | Short and practical: train and export a model, one `/predict` endpoint, then a batch endpoint. The minimum viable version of project 10. |
 | 🎬🇬🇧 | **[FastAPI Course for Beginners](https://www.youtube.com/watch?v=tLKKmouUams)** — freeCodeCamp | API fundamentals only (path/query parameters, request body, PUT/DELETE) — start here if you have never written an API at all. |
 | 🧪🇬🇧 | **[FastAPI — Tutorial User Guide](https://fastapi.tiangolo.com/tutorial/)** — official docs | The reference to keep open while building: request bodies, dependencies, error handling, testing, deployment. |
@@ -274,6 +274,6 @@ Covered, but only at one level — the next things worth hunting for:
 
 - **Advanced SQL / query performance** — the practice sets teach correctness, not `EXPLAIN`, indexing or tuning.
 - **Data quality & testing** — Great Expectations and dbt tests appear only as single modules inside the Zoomcamps.
-- **Feature stores / production feature pipelines** — the feature-engineering material stops at the notebook; nothing covers training/serving skew beyond [project 10](../projects/10-ship-it-deployment/README.md)'s checklist.
-- **LLM evaluation & RAG ops** — [project 09](../projects/09-rag-llm-assistant/README.md) links the RAGAS docs, but there is no course on evaluating or operating LLM systems.
+- **Feature stores / production feature pipelines** — the feature-engineering material stops at the notebook; nothing covers training/serving skew beyond [project 10](../Projects/10-ship-it-deployment/)'s checklist.
+- **LLM evaluation & RAG ops** — [project 09](../Projects/09-rag-llm-assistant/) links the RAGAS docs, but there is no course on evaluating or operating LLM systems.
 - **Specialisations past intro level** — §6 has intro CV/NLP playlists and nothing on modern detection/segmentation or training transformers from scratch.

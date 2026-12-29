@@ -20,8 +20,8 @@ Linear equations → vectors → matrices → linear systems → eigenvectors
 
 | Folder | Contents | Why it matters later |
 |---|---|---|
-| [`linear-algebra/`](./linear-algebra/README.md) | Seven ITI lessons on equations, vectors, matrices, systems, and eigenvectors | Features are vectors, model parameters are vectors, and transformations are matrices |
-| [`statistics/`](./statistics/README.md) | Eleven ITI lessons on graphs, spread, z-scores, correlation, and regression | Evaluation, uncertainty, outliers, and model assumptions depend on statistical reasoning |
+| [`linear-algebra/`](./linear-algebra/) | Seven ITI lessons on equations, vectors, matrices, systems, and eigenvectors | Features are vectors, model parameters are vectors, and transformations are matrices |
+| [`statistics/`](./statistics/) | Eleven ITI lessons on graphs, spread, z-scores, correlation, and regression | Evaluation, uncertainty, outliers, and model assumptions depend on statistical reasoning |
 
 ## How the source conversion works
 

@@ -21,7 +21,7 @@
 |---|---|---|
 | 🟩 **Data scientist** | stratified split, preprocessing pipeline, model comparison, grid search | `src/train.py`, CV table (linear → tree → forest → tuned) |
 | 🟦 **Data analyst** | the geographic story: the coastline plot coloured by price | `reports/figures/california_price_map.png` |
-| 🟥 **ML engineer** | a loadable artifact plus a CLI that predicts from a CSV | `models/california.joblib` + `predict.py` (input for [project 10](../10-ship-it-deployment/README.md)) |
+| 🟥 **ML engineer** | a loadable artifact plus a CLI that predicts from a CSV | `models/california.joblib` + `predict.py` (input for [project 10](../10-ship-it-deployment/)) |
 | 🟨 **Data engineer** (light) | reproducible fetch (`fetch_california_housing`), no data committed to git | one-line load, documented schema |
 
 ### Study this first
@@ -29,7 +29,7 @@
 | Prerequisite | Material | Why this project needs it |
 |---|---|---|
 | NumPy array/vector thinking | [`NumPy_Reference.md`](../../Libraries/NumPy/NumPy_Reference.md) | distance features and ratios are vector operations |
-| scikit-learn: `train_test_split`, `Pipeline`, `ColumnTransformer`, `GridSearchCV` | [§5](../../Learning%20Resources/README.md) · [`machine-learning/iti/Machine learning/Codes`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/iti) | this project is a pipeline-building exercise before it is a modelling one |
+| scikit-learn: `train_test_split`, `Pipeline`, `ColumnTransformer`, `GridSearchCV` | [§5](../../Learning%20Resources/README.md) · [`machine-learning/iti/Machine learning/Codes`](../../machine-learning/iti) | this project is a pipeline-building exercise before it is a modelling one |
 | RMSE vs MAE, residual analysis | [§1 applied statistics](../../Learning%20Resources/README.md) | the metric choice is argued in the README, with residuals to back it |
 | Git basics (branch, commit, ignore) | [§3](../../Learning%20Resources/README.md) | you will iterate on 20 model configs; unversioned notebooks lose the winner |
 | Matplotlib geo plotting, colour scales | [`Matplotlib_Seaborn_Reference.md`](../../Libraries/Matplotlib%20and%20Seaborn/Matplotlib_Seaborn_Reference.md) | the EDA argument is a map |
@@ -130,7 +130,7 @@ Wrap in a `ColumnTransformer` (numeric passthrough for tree models, scaled for l
 ### Phase 8 — Serve (2 h)
 - `joblib.dump(final_pipeline, "models/california.joblib")`.
 - `predict.py` CLI: reads a CSV, loads the pipeline, writes predictions + a printed RMSE if labels exist.
-- This artifact is the input for [project 10](../10-ship-it-deployment/README.md).
+- This artifact is the input for [project 10](../10-ship-it-deployment/).
 
 ---
 

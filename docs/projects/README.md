@@ -13,10 +13,10 @@ hidden inside unrelated lesson folders.
 
 | Track | Projects | What to practise |
 |---|---|---|
-| Data Engineering | [`data-engineering/projects/`](../data-engineering/projects/README.md) | Batch ETL, streaming fraud detection, and a cloud lakehouse |
-| Machine Learning | [`machine-learning/iti/projects/`](../machine-learning/iti/projects/README.md) | Problem definition, preprocessing, model selection, and delivery |
-| Data Analysis | [`Data analysis using python/Medical risk eda/`](<../Data analysis using python/Medical risk eda/Medical_Risk_EDA_Reference.md>) | A complete exploratory analysis case study |
-| Agentic AI | [`agentic-ai/projects/`](../agentic-ai/projects/README.md) | RAG HR assistant, ChatBI analysis agent, and deep-research agent |
+| Data Engineering | [`data-engineering/projects/`](../data-engineering/projects/) | Batch ETL, streaming fraud detection, and a cloud lakehouse |
+| Machine Learning | [`machine-learning/iti/projects/`](../machine-learning/iti/projects/) | Problem definition, preprocessing, model selection, and delivery |
+| Data Analysis | [`Data analysis using python/Medical risk eda/`](<../Data analysis using python/Medical risk eda/>) | A complete exploratory analysis case study |
+| Agentic AI | [`agentic-ai/projects/`](../agentic-ai/projects/) | RAG HR assistant, ChatBI analysis agent, and deep-research agent |
 
 ## Recommended project workflow
 

@@ -7,7 +7,7 @@
 | **Metric** | RAGAS: faithfulness, answer relevancy, context precision, context recall |
 | **Difficulty** | ⭐⭐⭐⭐ |
 | **Time** | 1–2 weeks |
-| **Stage** | [GenAI §7](../../Learning%20Resources/README.md) · after [project 07](../07-imdb-sentiment/README.md) |
+| **Stage** | [GenAI §7](../../Learning%20Resources/README.md) · after [project 07](../07-imdb-sentiment/) |
 
 ---
 
@@ -30,7 +30,7 @@
 | Prerequisite | Material | Why this project needs it |
 |---|---|---|
 | Python + HTTP/JSON (requests, status codes) | [§2](../../Learning%20Resources/README.md) · [§10 → FastAPI](../../Learning%20Resources/README.md) | you are building a client/server boundary around a model |
-| Embeddings and vector similarity | [§6](../../Learning%20Resources/README.md) · [project 07](../07-imdb-sentiment/README.md) | retrieval is cosine similarity over embedded chunks; the concept comes from NLP |
+| Embeddings and vector similarity | [§6](../../Learning%20Resources/README.md) · [project 07](../07-imdb-sentiment/) | retrieval is cosine similarity over embedded chunks; the concept comes from NLP |
 | How LLMs actually generate (tokens, context window, temperature) | [§7 → How does ChatGPT work?](../../Learning%20Resources/README.md) | you cannot debug grounding without knowing what the model can see |
 | Evaluation thinking: metrics, gold labels, failure buckets | [§1 applied statistics](../../Learning%20Resources/README.md) | RAGAS is only meaningful against a fixed eval set you built |
 | Git hygiene for secrets + container basics | [§3](../../Learning%20Resources/README.md) · [§9](../../Learning%20Resources/README.md) | an API key in a commit is the most common RAG project failure |
@@ -60,7 +60,7 @@ The project has four separable parts, and most beginners only build the first:
 
 | | |
 |---|---|
-| **Primary corpus (recommended)** | This repo: [`Learning Resources/README.md`](../../Learning%20Resources/README.md), [`data-engineering/`](../../data-engineering/Data_Engineering_Roadmap.md), [`Libraries/*/**_Reference.md`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Libraries), [`Data analysis using python/Guides/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Data%20analysis%20using%20python/Guides) |
+| **Primary corpus (recommended)** | This repo: [`Learning Resources/README.md`](../../Learning%20Resources/README.md), [`data-engineering/`](../../data-engineering), [`Libraries/*/**_Reference.md`](../../Libraries), [`Data analysis using python/Guides/`](../../Data%20analysis%20using%20python/Guides) |
 | **Benchmark corpus (optional)** | **HotpotQA** — [hotpotqa.github.io](https://hotpotqa.github.io/) · [Hugging Face](https://huggingface.co/datasets/hotpotqa/hotpot_qa) · 113k multi-hop questions **with gold supporting facts**, so retrieval can be scored objectively |
 | **Eval set** | 40–60 questions **you write**, with a reference answer and the correct source chunk id for each |
 | **Licence** | HotpotQA: CC BY-SA 4.0; this repo: free for learning |
@@ -140,7 +140,7 @@ Each bucket points at a different component — this table is the most valuable 
 
 ### Phase 7 — Ship (1 day)
 - CLI: `python ask.py "how do I pick a chart?"`.
-- Optional API: `POST /ask` → `{answer, sources, latency_ms}` (feeds [project 10](../10-ship-it-deployment/README.md)).
+- Optional API: `POST /ask` → `{answer, sources, latency_ms}` (feeds [project 10](../10-ship-it-deployment/)).
 - Log every query + retrieved ids + latency to a local file for inspection.
 
 ---

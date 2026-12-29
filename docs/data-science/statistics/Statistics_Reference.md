@@ -5,7 +5,7 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
-> Source map: all eleven original lessons are preserved in [`pdfs/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/data-science/statistics/pdfs).
+> Source map: all eleven original lessons are preserved in [`pdfs/`](./pdfs/).
 > The guide moves from describing a dataset to measuring relationships and
 > fitting a regression line.
 
@@ -13,17 +13,17 @@
 
 | Source | Coverage |
 |---|---|
-| [`01-introduction.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/01-introduction.pdf) | Contingency tables, frequencies, marginal/conditional proportions, percentages, and introductory scatterplots. |
-| [`02-graphs.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/02-graphs.pdf) | Variable types plus pie, bar, dot, histogram, and box plots; mean, median, mode, and normal shape. |
-| [`03-interquartile-range.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/03-interquartile-range.pdf) | Range, quartiles, percentiles, boxplot anatomy, IQR, and 1.5-IQR fences. |
-| [`04-variance-and-standard-deviation.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/04-variance-and-standard-deviation.pdf) | Sample variance and standard deviation with worked values. |
-| [`05-z-scores.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/05-z-scores.pdf) | Standardization, normal curves, empirical-rule regions, and percentile interpretation. |
-| [`06-correlation.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/06-correlation.pdf) | Scatterplot direction/strength and the warning that correlation is not causation. |
-| [`07-pearson-correlation.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/07-pearson-correlation.pdf) | Pearson `r`, its `[-1,1]` range, standardized-value formula, and a strong-positive example. |
-| [`08-regression-line.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/08-regression-line.pdf) | `y=a+bx`, residuals, and least-squares minimization. |
-| [`09-regression-analysis.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/09-regression-analysis.pdf) | Building equations, predictions, residual comparison, slope, and intercept interpretation. |
-| [`10-best-fitting-regression.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/10-best-fitting-regression.pdf) | Extended ordinary-least-squares lesson with candidate lines, residuals, and predictions. |
-| [`11-regression-example.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/statistics/pdfs/11-regression-example.pdf) | End-to-end data table, scatterplot, correlation, least-squares line, predictions, and residuals. |
+| [`01-introduction.pdf`](./pdfs/01-introduction.pdf) | Contingency tables, frequencies, marginal/conditional proportions, percentages, and introductory scatterplots. |
+| [`02-graphs.pdf`](./pdfs/02-graphs.pdf) | Variable types plus pie, bar, dot, histogram, and box plots; mean, median, mode, and normal shape. |
+| [`03-interquartile-range.pdf`](./pdfs/03-interquartile-range.pdf) | Range, quartiles, percentiles, boxplot anatomy, IQR, and 1.5-IQR fences. |
+| [`04-variance-and-standard-deviation.pdf`](./pdfs/04-variance-and-standard-deviation.pdf) | Sample variance and standard deviation with worked values. |
+| [`05-z-scores.pdf`](./pdfs/05-z-scores.pdf) | Standardization, normal curves, empirical-rule regions, and percentile interpretation. |
+| [`06-correlation.pdf`](./pdfs/06-correlation.pdf) | Scatterplot direction/strength and the warning that correlation is not causation. |
+| [`07-pearson-correlation.pdf`](./pdfs/07-pearson-correlation.pdf) | Pearson `r`, its `[-1,1]` range, standardized-value formula, and a strong-positive example. |
+| [`08-regression-line.pdf`](./pdfs/08-regression-line.pdf) | `y=a+bx`, residuals, and least-squares minimization. |
+| [`09-regression-analysis.pdf`](./pdfs/09-regression-analysis.pdf) | Building equations, predictions, residual comparison, slope, and intercept interpretation. |
+| [`10-best-fitting-regression.pdf`](./pdfs/10-best-fitting-regression.pdf) | Extended ordinary-least-squares lesson with candidate lines, residuals, and predictions. |
+| [`11-regression-example.pdf`](./pdfs/11-regression-example.pdf) | End-to-end data table, scatterplot, correlation, least-squares line, predictions, and residuals. |
 
 ## 1. Describing data
 

@@ -35,7 +35,7 @@ loss over blindly choosing a large epoch count.
 - [`Deep_Learning_Keras_Demo.ipynb`](notebooks/Deep_Learning_Keras_Demo.ipynb)
   is the most complete session: breast-cancer classification, California
   housing regression, curves, dropout, Adam, and early stopping.
-- [`model1.pkl`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/machine-learning/deep-learning/ann/model1.pkl) is the original serialized experiment artifact.
+- [`model1.pkl`](model1.pkl) is the original serialized experiment artifact.
   ⚠️ It is not a reproducible model contract; prefer saving a model together
   with its preprocessing, library versions, and evaluation record.
 

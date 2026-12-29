@@ -40,7 +40,7 @@ use scikit-learn datasets so no credentials or private data are needed.
 | [`Deep_Learning_Keras_Demo.ipynb`](ann/notebooks/Deep_Learning_Keras_Demo.ipynb) | A more complete classification and California-housing regression workflow with early stopping. | ⚠️ `fetch_california_housing()` downloads data on first use; this is intentional but requires network access. |
 | [`cnn_session_source.ipynb`](cnn/notebooks/cnn_session_source.ipynb) | MNIST CNN, VGG16 transfer learning, CIFAR-10, and an optional YOLO section. | ⚠️ It assumes a GPU and installs/imports optional packages up front. The companion runs CPU-safe MNIST and makes optional work explicit. |
 
-The original teaching slides remain in [`reference/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/deep-learning/reference). The ANN
+The original teaching slides remain in [`reference/`](reference/). The ANN
 deck is the conceptual source for layers, activations, losses, dropout,
 initialization, and optimizers. The CNN PDF and deck provide the visual
 explanation of filters, feature maps, pooling, and transfer learning.

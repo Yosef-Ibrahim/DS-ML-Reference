@@ -22,7 +22,7 @@
 | 🟦 **Data analyst** | survival by sex/class/family, the "why" (women and children first) | `notebooks/01_eda.ipynb`, three hypotheses written before modelling |
 | 🟩 **Data scientist** | baseline → logistic → forest, stratified CV, per-class metrics | CV table (mean ± std), confusion matrix, permutation importance |
 | 🟨 **Data engineer** (light) | one importable cleaning function, fixed dtypes, documented missing-value policy | `src/data.py`, note on why `Cabin` becomes `HasCabin` |
-| 🟥 **ML engineer** (light) | a saved `Pipeline` that a service could load | `models/titanic.joblib` — the input to [project 10](../10-ship-it-deployment/README.md) |
+| 🟥 **ML engineer** (light) | a saved `Pipeline` that a service could load | `models/titanic.joblib` — the input to [project 10](../10-ship-it-deployment/) |
 
 ### Study this first
 

@@ -45,9 +45,9 @@ demonstrations from production deployment requirements.
 
 | Project | Best time to start | Main skills |
 |---|---|---|
-| [`01-ecommerce-batch-etl/`](./projects/01-ecommerce-batch-etl/README.md) | After 04, 06, 09, and 10 | SQL, dimensional modeling, idempotent batch loads |
-| [`02-realtime-fraud-detection/`](./projects/02-realtime-fraud-detection/README.md) | After 11 and 15 | Kafka, streaming windows, state, and anomaly detection |
-| [`03-cloud-lakehouse-medallion/`](./projects/03-cloud-lakehouse-medallion/README.md) | After 10, 12, 13, and 15 | Airflow, cloud storage, Spark quality gates, medallion layers |
+| [`01-ecommerce-batch-etl/`](./projects/01-ecommerce-batch-etl/) | After 04, 06, 09, and 10 | SQL, dimensional modeling, idempotent batch loads |
+| [`02-realtime-fraud-detection/`](./projects/02-realtime-fraud-detection/) | After 11 and 15 | Kafka, streaming windows, state, and anomaly detection |
+| [`03-cloud-lakehouse-medallion/`](./projects/03-cloud-lakehouse-medallion/) | After 10, 12, 13, and 15 | Airflow, cloud storage, Spark quality gates, medallion layers |
 
 Read the [`projects/README.md`](./projects/README.md) before choosing a project.
 It maps every project task back to the curriculum and explains local, containerized,

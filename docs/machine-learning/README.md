@@ -38,12 +38,12 @@ credit information.
 
 | Stage | Directory | Outcomes | Main source mapping |
 |---|---|---|---|
-| 1. Foundations | [`iti/foundations/`](./iti/foundations/README.md) | Load, clean, select, scale, and split data without leakage | `Codes/1.1`–`1.6` |
-| 2. Supervised learning | [`iti/supervised/`](./iti/supervised/README.md) | Fit and interpret regression, classification, and neural-network models | `Codes/2.1`–`2.3`; regression/classification lectures |
-| 3. Evaluation and delivery | [`iti/evaluation/`](./iti/evaluation/README.md) | Choose metrics, cross-validate, tune, pipeline, and persist models | `Codes/1.3`, `3.1`–`3.4`; overfitting/confusion-matrix references |
-| 4. Unsupervised learning | [`iti/unsupervised/`](./iti/unsupervised/README.md) | Understand clustering and dimensionality reduction | Corrected roadmap and examples |
-| 5. Projects | [`iti/projects/`](./iti/projects/README.md) | Turn a question into a reproducible validated deliverable | `Project General Steps.pdf` |
-| 6. Deep Learning | [`deep-learning/`](./deep-learning/README.md) | Learn ANN, CNN, training, regularization, and image workflows | ANN/CNN sessions |
+| 1. Foundations | [`iti/foundations/`](./iti/foundations/) | Load, clean, select, scale, and split data without leakage | `Codes/1.1`–`1.6` |
+| 2. Supervised learning | [`iti/supervised/`](./iti/supervised/) | Fit and interpret regression, classification, and neural-network models | `Codes/2.1`–`2.3`; regression/classification lectures |
+| 3. Evaluation and delivery | [`iti/evaluation/`](./iti/evaluation/) | Choose metrics, cross-validate, tune, pipeline, and persist models | `Codes/1.3`, `3.1`–`3.4`; overfitting/confusion-matrix references |
+| 4. Unsupervised learning | [`iti/unsupervised/`](./iti/unsupervised/) | Understand clustering and dimensionality reduction | Corrected roadmap and examples |
+| 5. Projects | [`iti/projects/`](./iti/projects/) | Turn a question into a reproducible validated deliverable | `Project General Steps.pdf` |
+| 6. Deep Learning | [`deep-learning/`](./deep-learning/) | Learn ANN, CNN, training, regularization, and image workflows | ANN/CNN sessions |
 
 ## Run examples
 

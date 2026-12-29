@@ -18,11 +18,11 @@ Ten projects, each written as a **complete build sheet**: the problem, the datas
 
 | Track | What it owns | Repo material it draws on | Learn it in |
 |---|---|---|---|
-| 🟦 **Data Analysis** | framing the question, EDA, SQL, visualisation, the written memo | [`Data analysis using python/Guides`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Data%20analysis%20using%20python/Guides) · [`data-engineering/03-sql`](../data-engineering/03-sql/SQL_Reference.md) · [`Libraries/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Libraries) | [Learning Resources §4](../Learning%20Resources/README.md) |
-| 🟩 **Data Science** | features, models, cross-validation, metrics, statistics, interpretation | [`machine-learning/iti/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/iti) · [`data-science/statistics/`](../data-science/statistics/README.md) · [`data-science/linear-algebra/`](../data-science/linear-algebra/README.md) | [Learning Resources §1 + §5](../Learning%20Resources/README.md) |
-| 🟨 **data-engineering** | data contracts, schema, ingestion, quality checks, pipelines, reproducibility | [`data-engineering/`](../data-engineering/Data_Engineering_Roadmap.md) | [Learning Resources §4 → tooling](../Learning%20Resources/README.md) |
-| 🟥 **ML Engineering / MLOps** | packaging, serving, latency, monitoring, CI, versioning | [project 10](./10-ship-it-deployment/README.md) · [`data-engineering/`](../data-engineering/Data_Engineering_Roadmap.md) | [Learning Resources §5 MLOps + §9–§10](../Learning%20Resources/README.md) |
-| 🟪 **GenAI / LLM** | chunking, retrieval, prompting, grounded generation, LLM evaluation | [project 09](./09-rag-llm-assistant/README.md) | [Learning Resources §7](../Learning%20Resources/README.md) |
+| 🟦 **Data Analysis** | framing the question, EDA, SQL, visualisation, the written memo | [`Data analysis using python/Guides`](../Data%20analysis%20using%20python/Guides) · [`data-engineering/03-sql`](../data-engineering/03-sql) · [`Libraries/`](../Libraries) | [Learning Resources §4](../Learning%20Resources/README.md) |
+| 🟩 **Data Science** | features, models, cross-validation, metrics, statistics, interpretation | [`machine-learning/iti/`](../machine-learning/iti) · [`data-science/statistics/`](../data-science/statistics) · [`data-science/linear-algebra/`](../data-science/linear-algebra) | [Learning Resources §1 + §5](../Learning%20Resources/README.md) |
+| 🟨 **data-engineering** | data contracts, schema, ingestion, quality checks, pipelines, reproducibility | [`data-engineering/`](../data-engineering) | [Learning Resources §4 → tooling](../Learning%20Resources/README.md) |
+| 🟥 **ML Engineering / MLOps** | packaging, serving, latency, monitoring, CI, versioning | [project 10](./10-ship-it-deployment/) · [`data-engineering/`](../data-engineering) | [Learning Resources §5 MLOps + §9–§10](../Learning%20Resources/README.md) |
+| 🟪 **GenAI / LLM** | chunking, retrieval, prompting, grounded generation, LLM evaluation | [project 09](./09-rag-llm-assistant/) | [Learning Resources §7](../Learning%20Resources/README.md) |
 
 ---
 
@@ -32,16 +32,16 @@ Ten projects, each written as a **complete build sheet**: the problem, the datas
 
 | # | Project | 🟦 Analysis | 🟩 Science | 🟨 Engineering | 🟥 ML Eng | 🟪 GenAI |
 |---|---|:--:|:--:|:--:|:--:|:--:|
-| 01 | [Titanic](./01-titanic-survival/README.md) | ● | ● | ○ | ○ | — |
-| 02 | [House Prices (Ames)](./02-house-prices-ames/README.md) | ● | ● | ○ | ○ | — |
-| 03 | [California Housing](./03-california-housing/README.md) | ○ | ● | ○ | ● | — |
-| 04 | [Telco Churn](./04-telco-churn/README.md) | ● | ● | ○ | ● | — |
-| 05 | [Credit Card Fraud](./05-credit-card-fraud/README.md) | ○ | ● | ● | ○ | — |
-| 06 | [Image Classification](./06-image-classification/README.md) | ○ | ● | ○ | ● | — |
-| 07 | [IMDB Sentiment](./07-imdb-sentiment/README.md) | ○ | ● | ○ | ● | ○ |
-| 08 | [Olist SQL + EDA](./08-olist-sql-eda/README.md) | ● | — | ● | — | — |
-| 09 | [RAG LLM Assistant](./09-rag-llm-assistant/README.md) | ○ | ● | ● | ● | ● |
-| 10 | [Ship It: FastAPI + Docker](./10-ship-it-deployment/README.md) | ○ | ○ | ● | ● | ○ |
+| 01 | [Titanic](./01-titanic-survival/) | ● | ● | ○ | ○ | — |
+| 02 | [House Prices (Ames)](./02-house-prices-ames/) | ● | ● | ○ | ○ | — |
+| 03 | [California Housing](./03-california-housing/) | ○ | ● | ○ | ● | — |
+| 04 | [Telco Churn](./04-telco-churn/) | ● | ● | ○ | ● | — |
+| 05 | [Credit Card Fraud](./05-credit-card-fraud/) | ○ | ● | ● | ○ | — |
+| 06 | [Image Classification](./06-image-classification/) | ○ | ● | ○ | ● | — |
+| 07 | [IMDB Sentiment](./07-imdb-sentiment/) | ○ | ● | ○ | ● | ○ |
+| 08 | [Olist SQL + EDA](./08-olist-sql-eda/) | ● | — | ● | — | — |
+| 09 | [RAG LLM Assistant](./09-rag-llm-assistant/) | ○ | ● | ● | ● | ● |
+| 10 | [Ship It: FastAPI + Docker](./10-ship-it-deployment/) | ○ | ○ | ● | ● | ○ |
 
 **Reading the matrix:** 08 is the pure analyst/engineer project (relational modelling, no model). 09 is the only one that touches all five. 10 has almost no modelling — its whole difficulty is engineering. If a row has two ● in different tracks, the project is intentionally a **hand-off exercise**: the analyst's output or the scientist's model is someone else's input.
 
@@ -82,11 +82,11 @@ Each path starts from a prerequisite you can close in days, not months.
 
 | Before you start | Learn it here |
 |---|---|
-| Linear algebra, calculus, probability | [Learning Resources §1](../Learning%20Resources/README.md) · [`data-science/linear-algebra/`](../data-science/linear-algebra/README.md) |
-| Statistics: distributions, CI, hypothesis tests | [§1 applied statistics](../Learning%20Resources/README.md) · [`data-science/statistics/`](../data-science/statistics/README.md) |
-| ML algorithms + evaluation | [§5](../Learning%20Resources/README.md) · [`machine-learning/iti/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/iti) |
+| Linear algebra, calculus, probability | [Learning Resources §1](../Learning%20Resources/README.md) · [`data-science/linear-algebra/`](../data-science/linear-algebra) |
+| Statistics: distributions, CI, hypothesis tests | [§1 applied statistics](../Learning%20Resources/README.md) · [`data-science/statistics/`](../data-science/statistics) |
+| ML algorithms + evaluation | [§5](../Learning%20Resources/README.md) · [`machine-learning/iti/`](../machine-learning/iti) |
 | Feature engineering | [§4 → Feature engineering](../Learning%20Resources/README.md) |
-| scikit-learn pipelines | [`machine-learning/iti/Machine learning/Codes/3.3_Pipeline`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/iti) |
+| scikit-learn pipelines | [`machine-learning/iti/Machine learning/Codes/3.3_Pipeline`](../machine-learning/iti) |
 
 ### 🟨 Data engineer path — pipelines before models
 **08 → 05 (data quality + splits) → 09 (ingestion/index) → 10 (container)**
@@ -113,9 +113,9 @@ Each path starts from a prerequisite you can close in days, not months.
 
 | Before you start | Learn it here |
 |---|---|
-| Deep learning basics, embeddings | [§6](../Learning%20Resources/README.md) · [project 06](./06-image-classification/README.md) |
+| Deep learning basics, embeddings | [§6](../Learning%20Resources/README.md) · [project 06](./06-image-classification/) |
 | Transformers conceptually | [§7 → How does ChatGPT work?](../Learning%20Resources/README.md) |
-| Evaluation thinking (metrics, failure buckets) | [§1 applied statistics](../Learning%20Resources/README.md) · [project 07](./07-imdb-sentiment/README.md) |
+| Evaluation thinking (metrics, failure buckets) | [§1 applied statistics](../Learning%20Resources/README.md) · [project 07](./07-imdb-sentiment/) |
 
 ---
 
@@ -141,16 +141,16 @@ Each path starts from a prerequisite you can close in days, not months.
 
 | # | Project | Tracks | New skill it forces | Difficulty | Time |
 |---|---|---|---|---|---|
-| 01 | [Titanic](./01-titanic-survival/README.md) | 🟦🟩 | the full pipeline on a forgiving dataset | ⭐ | 1–2 d |
-| 02 | [House Prices](./02-house-prices-ames/README.md) | 🟦🟩 | feature engineering, target transforms | ⭐⭐ | 4–6 d |
-| 03 | [California Housing](./03-california-housing/README.md) | 🟩🟥 | splits, pipelines, saved artifact | ⭐⭐ | 3–4 d |
-| 04 | [Telco Churn](./04-telco-churn/README.md) | 🟦🟩🟥 | business framing, imbalance, explainability | ⭐⭐ | 3–4 d |
-| 05 | [Credit Card Fraud](./05-credit-card-fraud/README.md) | 🟩🟨 | PR-AUC, thresholds, cost-sensitive thinking | ⭐⭐⭐ | 4–5 d |
-| 06 | [Image Classification](./06-image-classification/README.md) | 🟩🟥 | CNNs: MNIST → F-MNIST → CIFAR-10 | ⭐⭐⭐ | 1–2 wk |
-| 07 | [IMDB Sentiment](./07-imdb-sentiment/README.md) | 🟩🟥🟪 | embeddings → RNN → transformer | ⭐⭐⭐ | 1 wk |
-| 08 | [Olist SQL + EDA](./08-olist-sql-eda/README.md) | 🟦🟨 | relational modelling, window functions, dashboard | ⭐⭐ | 5–7 d |
-| 09 | [RAG LLM Assistant](./09-rag-llm-assistant/README.md) | 🟩🟨🟥🟪 | chunking, retrieval, RAG evaluation | ⭐⭐⭐⭐ | 1–2 wk |
-| 10 | [Ship It](./10-ship-it-deployment/README.md) | 🟨🟥 | serving, containerising, testing, documenting | ⭐⭐⭐ | 4–6 d |
+| 01 | [Titanic](./01-titanic-survival/) | 🟦🟩 | the full pipeline on a forgiving dataset | ⭐ | 1–2 d |
+| 02 | [House Prices](./02-house-prices-ames/) | 🟦🟩 | feature engineering, target transforms | ⭐⭐ | 4–6 d |
+| 03 | [California Housing](./03-california-housing/) | 🟩🟥 | splits, pipelines, saved artifact | ⭐⭐ | 3–4 d |
+| 04 | [Telco Churn](./04-telco-churn/) | 🟦🟩🟥 | business framing, imbalance, explainability | ⭐⭐ | 3–4 d |
+| 05 | [Credit Card Fraud](./05-credit-card-fraud/) | 🟩🟨 | PR-AUC, thresholds, cost-sensitive thinking | ⭐⭐⭐ | 4–5 d |
+| 06 | [Image Classification](./06-image-classification/) | 🟩🟥 | CNNs: MNIST → F-MNIST → CIFAR-10 | ⭐⭐⭐ | 1–2 wk |
+| 07 | [IMDB Sentiment](./07-imdb-sentiment/) | 🟩🟥🟪 | embeddings → RNN → transformer | ⭐⭐⭐ | 1 wk |
+| 08 | [Olist SQL + EDA](./08-olist-sql-eda/) | 🟦🟨 | relational modelling, window functions, dashboard | ⭐⭐ | 5–7 d |
+| 09 | [RAG LLM Assistant](./09-rag-llm-assistant/) | 🟩🟨🟥🟪 | chunking, retrieval, RAG evaluation | ⭐⭐⭐⭐ | 1–2 wk |
+| 10 | [Ship It](./10-ship-it-deployment/) | 🟨🟥 | serving, containerising, testing, documenting | ⭐⭐⭐ | 4–6 d |
 
 ---
 
@@ -225,6 +225,6 @@ Each path starts from a prerequisite you can close in days, not months.
 - **[`REVIEW.md`](../REVIEW.md)** — the grading rubric (100 points, eight axes, automatic deductions, band gate) for submitted projects.
 - **[`SUBMISSION_TEMPLATE.md`](../SUBMISSION_TEMPLATE.md)** — copy this into your project as `README.md`; it mirrors the rubric field for field.
 - **[Learning Resources](../Learning%20Resources/README.md)** — the prerequisite material for every track, with a recommended study order.
-- **[`Data analysis using python/Guides`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Data%20analysis%20using%20python/Guides)** — the EDA checklist and chart-selection guide used in 01–05.
-- **[`data-engineering/`](../data-engineering/Data_Engineering_Roadmap.md)** — data models and SQL behind 05, 08, 09.
-- **[`Libraries/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/Libraries)** — NumPy, Pandas, Matplotlib/Seaborn references used everywhere.
+- **[`Data analysis using python/Guides`](../Data%20analysis%20using%20python/Guides)** — the EDA checklist and chart-selection guide used in 01–05.
+- **[`data-engineering/`](../data-engineering)** — data models and SQL behind 05, 08, 09.
+- **[`Libraries/`](../Libraries)** — NumPy, Pandas, Matplotlib/Seaborn references used everywhere.

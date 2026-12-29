@@ -7,7 +7,7 @@
 
 > Have an idea, correction, or new example to contribute (ML / Data Science / Data Analysis topics only)? Reach out using the contact info above.
 >
-> 📖 This is a **decision guide** — "which chart do I use for this kind of data/question?" — not tied to one dataset. For a worked example applying most of these chart types to a real dataset, see [`../../Libraries/Matplotlib and Seaborn/`](<../../Libraries/Matplotlib and Seaborn/Matplotlib_Seaborn_Reference.md>) and [`../Medical risk eda/`](<../Medical risk eda/Medical_Risk_EDA_Reference.md>).
+> 📖 This is a **decision guide** — "which chart do I use for this kind of data/question?" — not tied to one dataset. For a worked example applying most of these chart types to a real dataset, see [`../../Libraries/Matplotlib and Seaborn/`](<../../Libraries/Matplotlib and Seaborn/>) and [`../Medical risk eda/`](<../Medical risk eda/>).
 
 ## 1. Understanding Data Types
 

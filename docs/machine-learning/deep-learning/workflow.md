@@ -48,7 +48,7 @@ validation result.
 ## 7. Save a usable artifact
 
 Save the model together with preprocessing and a small metadata record. A
-standalone pickle such as [`ann/model1.pkl`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/machine-learning/deep-learning/ann/model1.pkl) may not reload
+standalone pickle such as [`ann/model1.pkl`](ann/model1.pkl) may not reload
 across Python or library versions and does not prove how inputs were prepared.
 
 ## Mapping to the source sessions

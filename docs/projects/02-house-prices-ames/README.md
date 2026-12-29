@@ -29,9 +29,9 @@
 | Prerequisite | Material | Why this project needs it |
 |---|---|---|
 | Pandas: dtypes, `fillna`, `pd.cut`, merge | [`Pandas_Reference.md`](../../Libraries/Pandas/Pandas_Reference.md) | 80 mixed-type columns; every transform is pandas work |
-| Distributions, skew, log transforms | [data-science/statistics](../../data-science/statistics/README.md) · [Learning Resources §1](../../Learning%20Resources/README.md) | the target is right-skewed and must be modelled in log space |
+| Distributions, skew, log transforms | [data-science/statistics](../../data-science/statistics) · [Learning Resources §1](../../Learning%20Resources/README.md) | the target is right-skewed and must be modelled in log space |
 | Feature engineering (encode → transform → bin) | [§4 → Feature engineering](../../Learning%20Resources/README.md) | this project *is* feature engineering; the model is the easy part |
-| Regularisation (Ridge/Lasso) and CV tuning | [§5](../../Learning%20Resources/README.md) · [`machine-learning/iti/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/machine-learning/iti) | 1,460 rows × 300+ encoded features overfits instantly |
+| Regularisation (Ridge/Lasso) and CV tuning | [§5](../../Learning%20Resources/README.md) · [`machine-learning/iti/`](../../machine-learning/iti) | 1,460 rows × 300+ encoded features overfits instantly |
 | Matplotlib/Seaborn for target and residual plots | [`Matplotlib_Seaborn_Reference.md`](../../Libraries/Matplotlib%20and%20Seaborn/Matplotlib_Seaborn_Reference.md) | you cannot justify a transform you never plotted |
 
 ---

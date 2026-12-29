@@ -8,9 +8,9 @@ Every brief keeps levels of difficulty as checkpoints for everyone.
 
 | Project | Main ideas | Starting point |
 |---|---|---|
-| [01-rag-hr-assistant](./01-rag-hr-assistant/README.md) | PDF chunking, embeddings, vector search, citations, "I don't know" discipline | [README](./01-rag-hr-assistant/README.md) |
-| [02-analysis-agent-chatbi](./02-analysis-agent-chatbi/README.md) | NL-to-SQL, views/procedures/functions, safe execution, charts, business reports | [README](./02-analysis-agent-chatbi/README.md) |
-| [03-deep-research-agent](./03-deep-research-agent/README.md) | Firecrawl research, reflexion, knowledge graph, SWOT, opportunity scoring | [README](./03-deep-research-agent/README.md) |
+| [01-rag-hr-assistant](./01-rag-hr-assistant/) | PDF chunking, embeddings, vector search, citations, "I don't know" discipline | [README](./01-rag-hr-assistant/README.md) |
+| [02-analysis-agent-chatbi](./02-analysis-agent-chatbi/) | NL-to-SQL, views/procedures/functions, safe execution, charts, business reports | [README](./02-analysis-agent-chatbi/README.md) |
+| [03-deep-research-agent](./03-deep-research-agent/) | Firecrawl research, reflexion, knowledge graph, SWOT, opportunity scoring | [README](./03-deep-research-agent/README.md) |
 
 ## Suggested study order
 

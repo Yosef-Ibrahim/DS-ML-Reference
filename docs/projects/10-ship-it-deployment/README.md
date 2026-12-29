@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Task** | Turn a trained model into a tested, containerised service |
-| **Input** | Your saved pipeline from [01](../01-titanic-survival/README.md), [03](../03-california-housing/README.md), [04](../04-telco-churn/README.md) or [05](../05-credit-card-fraud/README.md) |
+| **Input** | Your saved pipeline from [01](../01-titanic-survival/), [03](../03-california-housing/), [04](../04-telco-churn/) or [05](../05-credit-card-fraud/) |
 | **Metric** | Correctness (predictions match `evaluate.py`), p95 latency, cold-start time |
 | **Difficulty** | ⭐⭐⭐ |
 | **Time** | 4–6 days |

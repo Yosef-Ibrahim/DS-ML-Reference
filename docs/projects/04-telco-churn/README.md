@@ -29,7 +29,7 @@
 
 | Prerequisite | Material | Why this project needs it |
 |---|---|---|
-| Descriptive statistics, rate comparison, confidence intervals | [§1 applied statistics](../../Learning%20Resources/README.md) · [`data-science/statistics/`](../../data-science/statistics/README.md) | "26.5% churn" is only meaningful against a segment baseline |
+| Descriptive statistics, rate comparison, confidence intervals | [§1 applied statistics](../../Learning%20Resources/README.md) · [`data-science/statistics/`](../../data-science/statistics) | "26.5% churn" is only meaningful against a segment baseline |
 | Classification metrics: precision/recall/ROC/PR, calibration | [§5](../../Learning%20Resources/README.md) | the whole project is a metrics-and-threshold argument |
 | Class imbalance handling (weights, SMOTE inside folds) | [§4 → Feature engineering](../../Learning%20Resources/README.md) | 73/27 imbalance is easy to break with one wrong line |
 | Pandas joins/apply for segment tables | [`Pandas_Reference.md`](../../Libraries/Pandas/Pandas_Reference.md) | 16 categorical columns need reshaping before modelling |
@@ -119,7 +119,7 @@ The modelling is easy; the **framing** is the project. You must decide: is a fal
 
 ### Phase 8 — Extend
 - Add `class_weight` vs SMOTE vs undersampling comparison (same folds, one table).
-- Optional: write the scoring function for [project 10](../10-ship-it-deployment/README.md) (`POST /churn` → probability).
+- Optional: write the scoring function for [project 10](../10-ship-it-deployment/) (`POST /churn` → probability).
 
 ---
 

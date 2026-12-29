@@ -5,7 +5,7 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
-> Source map: the seven original lessons are preserved in [`pdfs/`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/tree/main/data-science/linear-algebra/pdfs).
+> Source map: the seven original lessons are preserved in [`pdfs/`](./pdfs/).
 > This guide reorganizes them into a numbered explanation and adds the
 > machine-learning interpretation that is usually missing from slide-only notes.
 
@@ -13,13 +13,13 @@
 
 | Source | Coverage |
 |---|---|
-| [`01-linear-equations.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/01-linear-equations.pdf) | Slope, point-slope form, and horizontal/vertical lines. |
-| [`02-vectors-part-1.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/02-vectors-part-1.pdf) | Vector coordinates, operations, dot product, angles, and scalar projection. |
-| [`03-vectors-part-2.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/03-vectors-part-2.pdf) | Linear systems, augmented matrices, and scaling/rotation/reflection/shear transformations. |
-| [`04-matrices.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/04-matrices.pdf) | Matrix dimensions, special matrices, transpose, operations, multiplication, and determinants. |
-| [`05-solving-linear-equations-matrix-inverse.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/05-solving-linear-equations-matrix-inverse.pdf) | `Ax=b`, Gaussian elimination, row operations, and matrix inverses. |
-| [`06-special-cases-linear-systems.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/06-special-cases-linear-systems.pdf) | Consistency, unique/no/infinite solutions, and transformation matrices. |
-| [`07-eigenvectors.pdf`](https://github.com/Yosef-Ibrahim/DS-ML-Reference/blob/main/data-science/linear-algebra/pdfs/07-eigenvectors.pdf) | Characteristic equations, eigenvalues, eigenvectors, and complex roots. |
+| [`01-linear-equations.pdf`](./pdfs/01-linear-equations.pdf) | Slope, point-slope form, and horizontal/vertical lines. |
+| [`02-vectors-part-1.pdf`](./pdfs/02-vectors-part-1.pdf) | Vector coordinates, operations, dot product, angles, and scalar projection. |
+| [`03-vectors-part-2.pdf`](./pdfs/03-vectors-part-2.pdf) | Linear systems, augmented matrices, and scaling/rotation/reflection/shear transformations. |
+| [`04-matrices.pdf`](./pdfs/04-matrices.pdf) | Matrix dimensions, special matrices, transpose, operations, multiplication, and determinants. |
+| [`05-solving-linear-equations-matrix-inverse.pdf`](./pdfs/05-solving-linear-equations-matrix-inverse.pdf) | `Ax=b`, Gaussian elimination, row operations, and matrix inverses. |
+| [`06-special-cases-linear-systems.pdf`](./pdfs/06-special-cases-linear-systems.pdf) | Consistency, unique/no/infinite solutions, and transformation matrices. |
+| [`07-eigenvectors.pdf`](./pdfs/07-eigenvectors.pdf) | Characteristic equations, eigenvalues, eigenvectors, and complex roots. |
 
 The filename of file 3 says vectors, but the deck also introduces systems and
 transformations; read it after vector basics. File 4 includes the 2x2

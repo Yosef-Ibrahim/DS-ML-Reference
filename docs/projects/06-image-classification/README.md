@@ -29,7 +29,7 @@
 | Prerequisite | Material | Why this project needs it |
 |---|---|---|
 | Python + NumPy array shapes | [`NumPy_Reference.md`](../../Libraries/NumPy/NumPy_Reference.md) | 90% of CNN bugs are shape bugs |
-| Linear algebra: matrix multiplication, convolution as a sum | [`data-science/linear-algebra/`](../../data-science/linear-algebra/README.md) · [§1](../../Learning%20Resources/README.md) | a conv layer is a sliding dot product; `Conv2D` params are k×k×C |
+| Linear algebra: matrix multiplication, convolution as a sum | [`data-science/linear-algebra/`](../../data-science/linear-algebra) · [§1](../../Learning%20Resources/README.md) | a conv layer is a sliding dot product; `Conv2D` params are k×k×C |
 | Calculus: gradients, chain rule | [§1 Calculus](../../Learning%20Resources/README.md) | backprop is the chain rule; you need it to read a learning curve |
 | Neural network basics (layers, loss, optimiser) | [§6](../../Learning%20Resources/README.md) · [`Machine Learning and Deep Learning/Sessions/Deep Learning`](../../Machine%20Learning%20and%20Deep%20Learning/Sessions) | start from the ANN session, not from a ResNet implementation |
 | Training hygiene: validation split, early stopping, LR schedules | [§5 → MLOps](../../Learning%20Resources/README.md) | without these you will tune on the test set by accident |

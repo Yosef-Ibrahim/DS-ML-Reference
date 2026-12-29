@@ -14,9 +14,9 @@ cloud accounts.
 
 | Project | Main ideas | Starting point |
 |---|---|---|
-| [01-ecommerce-batch-etl](./01-ecommerce-batch-etl/README.md) | Idempotent batch ingestion, validation, dimensional analytics | [README](./01-ecommerce-batch-etl/README.md) |
-| [02-realtime-fraud-detection](./02-realtime-fraud-detection/README.md) | Event streams, watermarks, feature windows, Spark Structured Streaming | [README](./02-realtime-fraud-detection/README.md) |
-| [03-cloud-lakehouse-medallion](./03-cloud-lakehouse-medallion/README.md) | Bronze/silver/gold layers, orchestration, cloud-ready paths | [README](./03-cloud-lakehouse-medallion/README.md) |
+| [01-ecommerce-batch-etl](./01-ecommerce-batch-etl/) | Idempotent batch ingestion, validation, dimensional analytics | [README](./01-ecommerce-batch-etl/README.md) |
+| [02-realtime-fraud-detection](./02-realtime-fraud-detection/) | Event streams, watermarks, feature windows, Spark Structured Streaming | [README](./02-realtime-fraud-detection/README.md) |
+| [03-cloud-lakehouse-medallion](./03-cloud-lakehouse-medallion/) | Bronze/silver/gold layers, orchestration, cloud-ready paths | [README](./03-cloud-lakehouse-medallion/README.md) |
 
 ## Suggested study order
 
