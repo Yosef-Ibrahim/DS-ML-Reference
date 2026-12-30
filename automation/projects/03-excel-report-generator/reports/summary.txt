@@ -1,0 +1,31 @@
+Monthly Sales Report — computed KPIs (same numbers as the Excel formulas)
+rows: 900
+gross_revenue: 4,283,120.49 EGP
+net_revenue: 3,947,452.90 EGP
+average_order_value: 4,759.02 EGP
+return_rate: 7.9%
+top_category: Beauty (920,404.35 EGP)
+top_month_by_net_revenue: 2025-11
+
+Category table:
+   category  orders   revenue  returns  return_rate
+     Beauty     188 920404.35       26         0.14
+Electronics     180 918365.07        8         0.04
+     Sports     178 858286.26       15         0.08
+       Home     183 804092.24       14         0.08
+    Fashion     171 781972.57        8         0.05
+
+Monthly table:
+  month  orders   revenue  net_revenue
+2025-01      66 310511.67    289781.80
+2025-02      81 333960.70    320160.59
+2025-03      63 339744.13    339744.13
+2025-04      60 247832.03    218093.97
+2025-05      67 318645.89    286607.62
+2025-06      68 286570.58    264025.34
+2025-07      75 338897.21    299184.15
+2025-08      73 364202.89    337603.90
+2025-09      74 437445.40    420989.99
+2025-10      82 422163.16    358788.85
+2025-11      98 457284.55    429785.44
+2025-12      93 425862.28    382687.12

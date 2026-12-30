@@ -1,0 +1,2 @@
+run_date,product_id,title,price,currency,in_stock,source
+2026-12-01,SKU-4821,Wireless Noise-Cancelling Headphones,1299.00,EGP,true,fixtures\product.html

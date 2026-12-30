@@ -1,0 +1,54 @@
+# Template: copy this file to .github/workflows/scheduled-monitor.yml in your repo.
+# It runs the health monitor every 6 hours, on manual trigger, and on push to the monitor code.
+# On failure it uploads the report and opens (or comments on) an issue with the label "automation-alert".
+name: Scheduled health monitor
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours, UTC. GitHub may delay scheduled runs a few minutes.
+  workflow_dispatch:
+  push:
+    paths:
+      - "automation/projects/05-scheduled-health-monitor/monitor.py"
+      - "automation/projects/05-scheduled-health-monitor/targets.json"
+      - ".github/workflows/scheduled-monitor.yml"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: automation/projects/05-scheduled-health-monitor
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run health monitor
+        id: check
+        run: python monitor.py --config targets.json --report reports/latest.md
+
+      - name: Upload report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: health-report
+          path: automation/projects/05-scheduled-health-monitor/reports/latest.md
+
+      - name: Open alert issue on failure
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create automation-alert --color "D93F0B" --description "Automated health monitor failure" 2>/dev/null || true
+          gh issue create \
+            --title "Health monitor failed on $(date -u +%Y-%m-%d)" \
+            --label automation-alert \
+            --body-file "reports/latest.md"

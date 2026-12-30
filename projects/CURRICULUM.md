@@ -23,6 +23,7 @@ Ten projects, each written as a **complete build sheet**: the problem, the datas
 | 🟨 **data-engineering** | data contracts, schema, ingestion, quality checks, pipelines, reproducibility | [`data-engineering/`](../data-engineering) | [Learning Resources §4 → tooling](../Learning%20Resources/README.md) |
 | 🟥 **ML Engineering / MLOps** | packaging, serving, latency, monitoring, CI, versioning | [project 10](./10-ship-it-deployment/) · [`data-engineering/`](../data-engineering) | [Learning Resources §5 MLOps + §9–§10](../Learning%20Resources/README.md) |
 | 🟪 **GenAI / LLM** | chunking, retrieval, prompting, grounded generation, LLM evaluation | [project 09](./09-rag-llm-assistant/) | [Learning Resources §7](../Learning%20Resources/README.md) |
+| 🟧 **Automation** (cross-cutting) | turning recurring analysis and checks into scheduled, tested runs | [`automation/projects/`](../automation/projects/) | [Automation Roadmap](../automation/Automation_Roadmap.md) |
 
 ---
 
@@ -226,5 +227,7 @@ Each path starts from a prerequisite you can close in days, not months.
 - **[`SUBMISSION_TEMPLATE.md`](../SUBMISSION_TEMPLATE.md)** — copy this into your project as `README.md`; it mirrors the rubric field for field.
 - **[Learning Resources](../Learning%20Resources/README.md)** — the prerequisite material for every track, with a recommended study order.
 - **[`Data analysis using python/Guides`](../Data%20analysis%20using%20python/Guides)** — the EDA checklist and chart-selection guide used in 01–05.
+- **[`data-analysis/`](../data-analysis/)** — the complete Data Analysis roadmap and five analyst projects (SQL, cohorts, A/B tests, funnels, data quality).
+- **[`automation/`](../automation/)** — the Automation roadmap and five runnable projects (file organizer, price tracker, Excel report, email digest, scheduled monitor).
 - **[`data-engineering/`](../data-engineering)** — data models and SQL behind 05, 08, 09.
 - **[`Libraries/`](../Libraries)** — NumPy, Pandas, Matplotlib/Seaborn references used everywhere.

@@ -6,6 +6,7 @@ __pycache__/
 venv/
 env/
 .ipynb_checkpoints/
+.pytest_cache/
 
 # ---- Secrets (never commit; see Projects/09) ----
 .env
@@ -40,6 +41,10 @@ Thumbs.db
 
 # ---- MkDocs build output ----
 site/
+
+# ---- Generated automation artifacts (regenerate with the project script) ----
+automation/projects/**/reports/*.xlsx
+automation/projects/**/reports/*.eml
 
 # Course archives (kept locally, not tracked)
 Linear Algebra ITI/

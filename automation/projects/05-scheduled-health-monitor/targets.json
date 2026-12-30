@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Example",
+    "url": "https://example.com",
+    "expect_status": 200,
+    "max_latency_ms": 5000
+  },
+  {
+    "name": "Python.org",
+    "url": "https://www.python.org",
+    "expect_status": 200,
+    "max_latency_ms": 8000
+  },
+  {
+    "name": "Docs site",
+    "url": "https://yosef-ibrahim.github.io/DS-ML-Reference/",
+    "expect_status": 200,
+    "max_latency_ms": 8000
+  }
+]

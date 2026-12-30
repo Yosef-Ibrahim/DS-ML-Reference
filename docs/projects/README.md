@@ -15,7 +15,9 @@ hidden inside unrelated lesson folders.
 |---|---|---|
 | Data Engineering | [`data-engineering/projects/`](../data-engineering/projects/) | Batch ETL, streaming fraud detection, and a cloud lakehouse |
 | Machine Learning | [`machine-learning/iti/projects/`](../machine-learning/iti/projects/) | Problem definition, preprocessing, model selection, and delivery |
-| Data Analysis | [`Data analysis using python/Medical risk eda/`](<../Data analysis using python/Medical risk eda/>) | A complete exploratory analysis case study |
+| Data Analysis (EDA workshop) | [`Data analysis using python/Medical risk eda/`](<../Data analysis using python/Medical risk eda/>) | A complete exploratory analysis case study |
+| Data Analysis (full track) | [`data-analysis/projects/`](../data-analysis/projects/) | Five runnable analyst projects: retail sales (SQL), cohort retention, A/B test, funnel, data quality audit |
+| Automation | [`automation/projects/`](../automation/projects/) | Five runnable automation projects: file organizer, price tracker, Excel report, email digest, scheduled health monitor |
 | Agentic AI | [`agentic-ai/projects/`](../agentic-ai/projects/) | RAG HR assistant, ChatBI analysis agent, and deep-research agent |
 
 ## Recommended project workflow

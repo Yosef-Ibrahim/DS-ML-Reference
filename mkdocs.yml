@@ -78,6 +78,21 @@ nav:
       - Medical risk eda:
           - 🩺 Medical Risk Factors — Exploratory Data Analysis (EDA): Data analysis using python/Medical risk eda/Medical_Risk_EDA.ipynb
           - 🩺 Medical Risk Factors — Exploratory Data Analysis (EDA) (guide): Data analysis using python/Medical risk eda/Medical_Risk_EDA_Reference.md
+  - data-analysis:
+      - Data Analysis Track: data-analysis/README.md
+      - 🧭 Data Analysis Roadmap: data-analysis/Data_Analysis_Roadmap.md
+      - projects:
+          - Data Analysis Projects: data-analysis/projects/README.md
+          - 01-retail-sales-analysis:
+              - 01 — Retail Sales Analysis (SQL + pandas): data-analysis/projects/01-retail-sales-analysis/README.md
+          - 02-cohort-retention-analysis:
+              - 02 — Cohort Retention Analysis: data-analysis/projects/02-cohort-retention-analysis/README.md
+          - 03-ab-test-analysis:
+              - 03 — A/B Test Analysis (checkout flow): data-analysis/projects/03-ab-test-analysis/README.md
+          - 04-funnel-conversion-analysis:
+              - 04 — Funnel Conversion Analysis (event data): data-analysis/projects/04-funnel-conversion-analysis/README.md
+          - 05-data-quality-audit:
+              - 05 — Data Quality Audit: data-analysis/projects/05-data-quality-audit/README.md
   - Learning Resources:
       - 🎓 Learning Resources: Learning Resources/README.md
   - Libraries:
@@ -239,6 +254,21 @@ nav:
                   - Introductory neural networks: machine-learning/iti/supervised/neural-networks/guide.md
           - unsupervised:
               - Unsupervised learning roadmap: machine-learning/iti/unsupervised/README.md
+  - automation:
+      - Automation Track: automation/README.md
+      - 🧭 Automation Roadmap: automation/Automation_Roadmap.md
+      - projects:
+          - Automation Projects: automation/projects/README.md
+          - 01-file-organizer:
+              - 01 — File Organizer CLI: automation/projects/01-file-organizer/README.md
+          - 02-price-tracker:
+              - 02 — Price Tracker: automation/projects/02-price-tracker/README.md
+          - 03-excel-report-generator:
+              - 03 — Excel Report Generator: automation/projects/03-excel-report-generator/README.md
+          - 04-email-digest-automation:
+              - 04 — Email Digest Automation: automation/projects/04-email-digest-automation/README.md
+          - 05-scheduled-health-monitor:
+              - 05 — Scheduled Health Monitor: automation/projects/05-scheduled-health-monitor/README.md
   - projects:
       - Projects Index: projects/README.md
       - 🛠️ Projects — multi-track, A to Z: projects/CURRICULUM.md

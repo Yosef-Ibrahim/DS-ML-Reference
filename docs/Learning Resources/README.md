@@ -30,6 +30,7 @@ The topics build on each other. This is the order that avoids gaps:
 | 6 | **Deep Learning** | [`Machine Learning and Deep Learning/Sessions/Deep Learning`](../Machine%20Learning%20and%20Deep%20Learning/Sessions) | §6 |
 | 7 | **Generative AI & LLMs** | (no folder yet — see *Gaps*) | §7 |
 | 8 | **Docker → Cloud → Deployment** | [`Data Engineering/`](../data-engineering) | §8–§10 |
+| 9 | **Automation & workflow tools** | [`automation/`](../automation) | §12 |
 | — | **General channels** to keep in the background | all of the above | §11 |
 
 > Git (§3) is small and self-contained: it is safe to do it *between* §2 and §4, or as a side task while studying §2.
@@ -111,6 +112,9 @@ After these three, move to the library references: [`Libraries/NumPy`](../Librar
 |---|---|---|
 | 🎬🇪🇬 | **[Exploratory Data Analysis using Python](https://www.youtube.com/watch?v=KeVlGtU8Zjs)** — بالعربي Big Data | Pairs directly with [`EDA_Methods_Reference.md`](../Data%20analysis%20using%20python/Guides/EDA_Methods_Reference.md) and the [Medical Risk EDA](../Data%20analysis%20using%20python/Medical%20risk%20eda) case study. |
 | 🎬🇪🇬 | **[SQL for Data Analysis](https://www.youtube.com/watch?v=kb-_GbpH3sQ)** — بالعربي Big Data | Pairs with [`SQL_Reference.md`](../data-engineering/03-sql/SQL_Reference.md). Watch after the data-modeling step. |
+| 📄🇬🇧 | **[Data Analysis Roadmap — 12 modules](../data-analysis/Data_Analysis_Roadmap.md)** | The structured analyst path (Excel → SQL → pandas → statistics → BI → portfolio) with a verified resource table in every module. |
+| 🧪🇬🇧 | **[pandas — Kaggle Learn](https://www.kaggle.com/learn/pandas)** · **[Data Cleaning](https://www.kaggle.com/learn/data-cleaning)** · **[Data Visualization](https://www.kaggle.com/learn/data-visualization)** | Interactive, graded pandas/cleaning/Seaborn courses that pair with the roadmap modules 05, 06, and 08. |
+| 📄🇬🇧 | **[10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html)** · **[SciPy docs](https://docs.scipy.org/doc/scipy/)** · **[statsmodels docs](https://www.statsmodels.org/stable/index.html)** | Official references for pandas, `scipy.stats` tests, and regression. |
 
 ### Feature engineering (the bridge into §5)
 
@@ -225,6 +229,31 @@ Everything above ends with a saved model. This section is what happens to it: tr
 | 🧪🇬🇧 | **[FastAPI — Tutorial User Guide](https://fastapi.tiangolo.com/tutorial/)** — official docs | The reference to keep open while building: request bodies, dependencies, error handling, testing, deployment. |
 
 ---
+
+---
+
+## 1️⃣2️⃣ Automation & Workflow Tools
+
+Supports the [Automation Roadmap](../automation/Automation_Roadmap.md) and
+[`automation/projects/`](../automation/projects/). Every link below was opened
+and checked (HTTP 200).
+
+| Type | Resource | Notes |
+|---|---|---|
+| 📄🇬🇧 | **[Automate the Boring Stuff with Python (3rd ed.)](https://automatetheboringstuff.com/3e/)** — Al Sweigart | Free online book and the best starting point: Python basics → files & folders → regex → CSV/JSON → Excel → email → web scraping → GUI automation. |
+| 📄🇬🇧 | **[pathlib docs](https://docs.python.org/3/library/pathlib.html)** · **[argparse docs](https://docs.python.org/3/library/argparse.html)** · **[logging HOWTO](https://docs.python.org/3/howto/logging.html)** · **[csv docs](https://docs.python.org/3/library/csv.html)** | The stdlib tools that make a script a reliable CLI: paths, flags, logs, CSV. |
+| 📄🇬🇧 | **[Requests docs](https://requests.readthedocs.io/en/latest/)** · **[Beautiful Soup docs](https://beautiful-soup-4.readthedocs.io/en/latest/)** | HTTP and HTML parsing for scraping and public APIs. Always prefer an official API; respect `robots.txt`. |
+| 📄🇬🇧 | **[Playwright for Python](https://playwright.dev/python/)** | Browser automation: locators, waits, forms, downloads, login state, traces. Needs browser binaries (~100–300 MB). |
+| 📄🇬🇧 | **[openpyxl docs](https://openpyxl.readthedocs.io/en/stable/)** · **[email examples](https://docs.python.org/3/library/email.examples.html)** · **[smtplib docs](https://docs.python.org/3/library/smtplib.html)** | Excel reports with formulas/charts, and HTML+text email with attachments. |
+| 📄🇬🇧 | **[urllib.request](https://docs.python.org/3/library/urllib.request.html)** | Stdlib HTTP client used by the health monitor (no dependency needed). |
+| 📄🇬🇧 | **[schedule docs](https://schedule.readthedocs.io/en/stable/)** · **[crontab.guru](https://crontab.guru/)** | In-process scheduling for Python, and an interactive cron expression explainer. |
+| 📄🇬🇧 | **[n8n docs](https://docs.n8n.io/)** + **[n8n courses](https://docs.n8n.io/courses/)** | Low-code workflow automation (self-hostable): triggers, HTTP, IF, Code, credentials, error workflows. |
+| 📄🇬🇧 | **[Power Automate docs](https://learn.microsoft.com/en-us/power-automate/)** — Microsoft Learn | Microsoft 365 workflow automation: scheduled cloud flows, connectors, approvals, desktop flows (RPA). |
+| 📄🇬🇧 | **[GitHub Actions docs](https://docs.github.com/en/actions)** + **[quickstart](https://docs.github.com/en/actions/writing-workflows/quickstart)** | CI and scheduled workflows: cron, secrets, artifacts, least-privilege permissions. |
+| 📄🇬🇧 | **[pytest docs](https://docs.pytest.org/en/stable/)** | Tests with `tmp_path`, fixtures and parametrized edge cases. |
+
+Repo side: [`automation/Automation_Roadmap.md`](../automation/Automation_Roadmap.md)
+(12 modules) and five runnable projects in [`automation/projects/`](../automation/projects/).
 
 ## 1️⃣1️⃣ General Channels (reference shelf, not a course)
 

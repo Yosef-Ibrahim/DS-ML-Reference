@@ -6,7 +6,7 @@
 **Phone:** 01119834356
 
 > A structured, example-driven reference for Data Analysis, Data Science,
-> Machine Learning, Deep Learning, Agentic AI, and Data Engineering.
+> Machine Learning, Deep Learning, Agentic AI, Data Engineering, and Automation.
 
 ## 1. What happened in this repository?
 
@@ -36,9 +36,17 @@ without throwing away the original teaching material:
 DS-ML-Reference/
 ├── README.md
 ├── Libraries/
-├── Data analysis using python/
+├── Data analysis using python/          # EDA guides + one worked case study
 │   ├── Guides/
 │   └── Medical risk eda/
+├── data-analysis/                       # Complete analyst track: 12-module roadmap + 5 runnable projects
+│   ├── README.md
+│   ├── Data_Analysis_Roadmap.md
+│   └── projects/01-retail-sales-analysis/ … 05-data-quality-audit/
+├── automation/                          # Automation track: 12-module roadmap + 5 runnable projects
+│   ├── README.md
+│   ├── Automation_Roadmap.md
+│   └── projects/01-file-organizer/ … 05-scheduled-health-monitor/
 ├── data-science/
 │   ├── README.md
 │   ├── linear-algebra/
@@ -98,21 +106,24 @@ lost.
 
 | Track | Start here | What it answers |
 |---|---|---|
-| Data Analysis | [`Data analysis using python/Guides/`](<./Data analysis using python/Guides/>) | How do I inspect, clean, summarize, and communicate data? |
+| Data Analysis (EDA workshop) | [`Data analysis using python/Guides/`](<./Data analysis using python/Guides/>) | How do I inspect, clean, summarize, and communicate data in Python? |
+| Data Analysis (full track) | [`data-analysis/Data_Analysis_Roadmap.md`](./data-analysis/Data_Analysis_Roadmap.md) | What do I study, in what order, and what do I build as an analyst — Excel, SQL, pandas, statistics, BI dashboards? |
 | Data Science foundations | [`data-science/`](./data-science/) | What mathematical and statistical ideas make modeling reliable? |
 | Machine Learning | [`machine-learning/`](./machine-learning/) | How do I train, evaluate, compare, and deploy predictive models? |
 | Machine Learning + Deep Learning | [`machine-learning/`](./machine-learning/) | How do I prepare data, train/evaluate classical models, then progress to ANN/CNN? |
 | Data Engineering | [`data-engineering/Data_Engineering_Roadmap.md`](./data-engineering/Data_Engineering_Roadmap.md) | How do I build reliable systems that collect, transform, store, and serve data? |
 | Agentic AI | [`agentic-ai/`](./agentic-ai/) | How do I build RAG, ChatBI, and deep-research agents with tools, memory, and evaluation? |
+| Automation | [`automation/Automation_Roadmap.md`](./automation/Automation_Roadmap.md) | How do I make a recurring task run reliably and on time — scripts, scraping, scheduling, n8n, GitHub Actions? |
 
 ### Recommended complete order
 
 ```text
-Python → NumPy/Pandas → Data Analysis
+Python → NumPy/Pandas → Data Analysis (full track: Excel → SQL → pandas → statistics → BI)
        → Linear Algebra → Statistics
        → Classical Machine Learning → Deep Learning
        → Agentic AI (RAG → ChatBI → Deep Research)
        → Data Engineering in parallel for production systems
+       → Automation (scripts → scraping → scheduling → CI → no-code workflows)
 ```
 
 Linear algebra explains vectors, matrices, transformations, and optimization.
@@ -223,6 +234,34 @@ Three files turn the curriculum into something a stranger can actually join:
 `reports/results.md` → submit → get the score, the deduction (if any), and the one fix
 that matters most. `.gitignore` keeps model artifacts, archives, and secrets out of a
 submission so nothing inflated sneaks into the review.
+
+## 6d. Data Analysis track (complete curriculum)
+
+The [`data-analysis/`](./data-analysis/) folder is the structured analyst path,
+separate from the Python EDA workshop in `Data analysis using python/`:
+
+- **[`Data_Analysis_Roadmap.md`](./data-analysis/Data_Analysis_Roadmap.md)** — 12 modules,
+  in order: the question → Excel → SQL part 1 → SQL part 2 (CTEs, windows) → Python/pandas →
+  data cleaning → statistics for analysts (A/B tests) → visualisation & storytelling →
+  analyst workflows (funnel, cohort, RFM) → analytics engineering (dbt) → BI dashboards → portfolio.
+  Each module lists its output, checkpoint, time, and verified resources.
+- **Five runnable projects** in [`data-analysis/projects/`](./data-analysis/projects/):
+  retail sales analysis, cohort retention, A/B test readout, funnel conversion, and a data
+  quality audit. Each ships seeded sample data, code, tests where relevant, and a generated
+  `reports/results.md` with the numbers from the sample run.
+
+## 6e. Automation track
+
+The [`automation/`](./automation/) folder teaches reliable automation:
+
+- **[`Automation_Roadmap.md`](./automation/Automation_Roadmap.md)** — 12 modules:
+  mindset → Python for automation → files/batch → Excel/CSV/PDF/email → web scraping & APIs →
+  browser automation (Playwright) → scheduling (cron, Task Scheduler, n8n, Power Automate) →
+  reliability, tests, secrets → Git/CI & GitHub Actions → Docker → low-code/RPA choices → capstone.
+- **Five runnable projects** in [`automation/projects/`](./automation/projects/):
+  file organizer CLI (dry-run + manifest + undo), price tracker (HTML fixture + alert + tests),
+  Excel report generator (formulas + charts), email digest (dry-run `.eml` + SMTP send),
+  and a scheduled health monitor (GitHub Actions cron + n8n workflow template).
 
 ## 7. File-format policy
 
