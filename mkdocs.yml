@@ -95,6 +95,7 @@ nav:
               - 05 — Data Quality Audit: data-analysis/projects/05-data-quality-audit/README.md
   - Learning Resources:
       - 🎓 Learning Resources: Learning Resources/README.md
+      - Who to follow: who-to-follow.md
   - Libraries:
       - Matplotlib and Seaborn:
           - 📊 Matplotlib & Seaborn Reference: Libraries/Matplotlib and Seaborn/Matplotlib_Seaborn.ipynb
