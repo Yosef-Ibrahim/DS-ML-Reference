@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟦 Data Analysis Track  
+> **🔙 Before you:** none — start here. Only basic computer literacy and school math are needed.  
+> **▶️ Next step:** [Data Analysis Roadmap](./Data_Analysis_Roadmap.md) → then [Projects](./projects/README.md)
+
 > The job is not "run `describe()`". The job is to turn a business question
 > into a correct number, a clear chart, and a recommendation someone can act on.
 > This track teaches that end to end: Excel → SQL → Python/pandas → statistics

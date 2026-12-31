@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟩 Data Science Foundations → Statistics  
+> **🔙 Before you:** [Linear Algebra](../linear-algebra/README.md)  
+> **▶️ Next step:** [Statistics Reference](./Statistics_Reference.md) → then [Machine Learning](../../machine-learning/README.md)
+
 This folder reorganizes the eleven ITI Statistics lessons into a practical
 sequence. The original PDFs are in `pdfs/`; the reference guide explains what
 each lesson contributes to exploratory analysis and machine learning.

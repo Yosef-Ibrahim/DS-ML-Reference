@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟧 Automation Track  
+> **🔙 Before you:** none — start here. Basic Python helps; module 02 reviews what you need.  
+> **▶️ Next step:** [Automation Roadmap](./Automation_Roadmap.md) → then [Projects](./projects/README.md)
+
 > Automation is the discipline of making a computer do a recurring task
 > correctly, on time, without you watching. This track starts from Python
 > scripting, then adds web scraping, browser automation, scheduling, no-code

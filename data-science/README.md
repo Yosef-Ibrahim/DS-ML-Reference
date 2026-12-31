@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟩 Data Science Foundations  
+> **🔙 Before you:** none — start here.  
+> **▶️ Next step:** [Linear Algebra](./linear-algebra/README.md) → [Statistics](./statistics/README.md)
+
 This track contains the mathematical and statistical foundation required to
 understand data analysis and machine learning. It is intentionally separate
 from the `machine-learning/` track: these folders explain *why* algorithms

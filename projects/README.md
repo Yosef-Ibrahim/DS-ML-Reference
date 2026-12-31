@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🛠️ Projects Index  
+> **🔙 Before you:** pick a track first (Home → “Which track should I follow?”)  
+> **▶️ Next step:** [Curriculum — all ten projects](./CURRICULUM.md) → then [01 — Titanic](./01-titanic-survival/README.md)
+
 This folder is the single entry point for practical projects. The source code
 stays with the track it teaches, while this index prevents projects from being
 hidden inside unrelated lesson folders.

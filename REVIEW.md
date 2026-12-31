@@ -1,5 +1,9 @@
 # 📋 REVIEW.md — how a submitted project gets graded
 
+> **📍 You are here:** Home → 📋 Repo files → REVIEW.md  
+> **🔙 Before you:** [Projects Curriculum](./projects/CURRICULUM.md)  
+> **▶️ Next step:** [SUBMISSION_TEMPLATE.md](./SUBMISSION_TEMPLATE.md)
+
 A submission is graded against **the benchmark bands that already exist in this repo**, not against vibes. Every project file has §5 *Reference results* (what real people scored, with sources) and §6 *Where you should land* (the bands). Those two sections are the scoring anchor.
 
 **A review takes 30–45 minutes.** A reviewer reads the submission's README, opens `reports/results.md`, re-runs at most one command, and fills this rubric.

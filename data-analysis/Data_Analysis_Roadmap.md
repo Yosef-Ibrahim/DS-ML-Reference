@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟦 Data Analysis Track → Roadmap  
+> **🔙 Before you:** [Data Analysis Track overview](./README.md)  
+> **▶️ Next step:** Module 01 in §1 below → [Projects](./projects/README.md) when a module tells you to build
+
 > A complete analyst path: 12 modules, in order, each ending with an output you
 > can show. Study time is honest: ~10–12 weeks at 8–10 hours/week, or ~20 weeks
 > at 4–5 hours/week. Excel, SQL and Python are all taught; none is assumed.

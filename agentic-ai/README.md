@@ -1,5 +1,9 @@
 # Agentic AI Track
 
+> **📍 You are here:** Home → 🟪 Agentic AI  
+> **🔙 Before you:** Python basics and one LLM API key (a free tier is enough)  
+> **▶️ Next step:** [Overview](./overview.md) → [Resources](./resources.md) → [Projects](./projects/README.md)
+
 This directory is the home for Agentic AI material: LLM agents that use tools,
 memory, retrieval, and evaluation loops to complete multi-step tasks. It covers
 RAG assistants, data-analysis (ChatBI) agents, and deep-research agents, with a

@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟥 Machine Learning  
+> **🔙 Before you:** [Data Science Foundations](../data-science/README.md), Python and pandas  
+> **▶️ Next step:** [iti/ — Foundations](./iti/foundations/README.md) → stages 2–4 → [Deep Learning](./deep-learning/README.md). Practise with [Projects](./iti/projects/README.md)
+
 ## Purpose
 
 This is the single entry point for all machine-learning material. It has two

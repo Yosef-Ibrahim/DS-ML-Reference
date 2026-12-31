@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟧 Automation Track → Projects  
+> **🔙 Before you:** [Automation Roadmap](../Automation_Roadmap.md)  
+> **▶️ Next step:** [Project 01 — File Organizer CLI](./01-file-organizer/README.md)
+
 Five automation projects that actually run. Each has a CLI, a safe default
 (dry-run), a log, and where it matters, tests. None needs a paid service, a
 cloud account, or committed secrets.

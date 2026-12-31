@@ -1,5 +1,9 @@
 # 🎓 Learning Resources
 
+> **📍 You are here:** Home → 🎓 Learning Resources  
+> **🔙 Before you:** none — this page supports every track  
+> **▶️ Next step:** follow the **Recommended Study Order** below, then open the track it points to
+
 Every external course link used to build this repo, organised by **stage** rather than by the order they were collected.
 Each section says which folder of this repo the material supports, so a video course and the written reference sit next to each other.
 

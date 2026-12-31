@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟩 Data Science Foundations → Linear Algebra  
+> **🔙 Before you:** none — start here.  
+> **▶️ Next step:** [Linear Algebra Reference](./Linear_Algebra_Reference.md) → then [Statistics](../statistics/README.md)
+
 This folder reorganizes the seven ITI Linear Algebra lessons into a progression
 from equations to eigenvectors. The original PDFs are preserved under `pdfs/`;
 the reference guide explains the mathematics and its connection to machine

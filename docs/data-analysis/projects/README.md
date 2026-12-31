@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟦 Data Analysis Track → Projects  
+> **🔙 Before you:** [Data Analysis Roadmap](../Data_Analysis_Roadmap.md)  
+> **▶️ Next step:** [Project 01 — Retail Sales Analysis](./01-retail-sales-analysis/README.md)
+
 Five complete analyst projects. Each folder has a brief (`README.md`), a seeded
 sample-data generator, runnable analysis code, and a `reports/results.md` that
 the code writes. Replace the sample data with a real dataset (links in the

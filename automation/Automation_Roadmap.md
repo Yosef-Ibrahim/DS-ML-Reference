@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟧 Automation Track → Roadmap  
+> **🔙 Before you:** [Automation Track overview](./README.md)  
+> **▶️ Next step:** Module 01 in §1 below → [Projects](./projects/README.md) when a module tells you to build
+
 > Twelve modules from "what should I automate?" to "it runs every day and I
 > trust it". Time: ~8–10 weeks at 8–10 h/week, or ~16 weeks at 4–5 h/week.
 > Python is the main tool; no-code tools (n8n, Power Automate, GitHub Actions)

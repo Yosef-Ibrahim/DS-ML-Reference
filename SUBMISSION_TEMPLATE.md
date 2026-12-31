@@ -1,5 +1,9 @@
 # <Project #> — <Project name>
 
+> **📍 You are here:** Home → 📋 Repo files → SUBMISSION_TEMPLATE.md  
+> **🔙 Before you:** [REVIEW.md](./REVIEW.md)  
+> **▶️ Next step:** copy this file into your project as its `README.md` and fill every field
+
 > Copy this file into your project as `README.md` and fill every field. Delete the guidance quotes when you're done.
 > It mirrors [`REVIEW.md`](./REVIEW.md) exactly: a reviewer who cannot find a field here cannot grade that axis.
 

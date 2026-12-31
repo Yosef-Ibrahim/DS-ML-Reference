@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟨 Data Engineering → Roadmap  
+> **🔙 Before you:** none — start at step 01. SQL helps, but step 03 teaches it.  
+> **▶️ Next step:** [01 — Fundamentals](./01-fundamentals/DE_Fundamentals.md) → [Projects](./projects/README.md)
+
 > This track moves from concepts and relational foundations to distributed,
 > cloud, MLOps, optimization, and production projects. Read the numbered folders
 > in order; each stage assumes the previous one.

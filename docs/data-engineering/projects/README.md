@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟨 Data Engineering → Projects  
+> **🔙 Before you:** [Data Engineering Roadmap](../Data_Engineering_Roadmap.md)  
+> **▶️ Next step:** [01 — E-commerce Batch ETL](./01-ecommerce-batch-etl/README.md)
+
 This suite turns the concepts in the surrounding Data Engineering notes into
 three small, reproducible projects. Every example is safe to run locally:
 there are no embedded credentials, paid services, network calls, or required

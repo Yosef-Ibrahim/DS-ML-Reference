@@ -1,5 +1,9 @@
 # 🛠️ Projects — multi-track, A to Z
 
+> **📍 You are here:** Home → 🛠️ Projects → Curriculum  
+> **🔙 Before you:** [Projects Index](./README.md)  
+> **▶️ Next step:** pick a project in the table below → follow its §0 “Study this first” links before you start
+
 Ten projects, each written as a **complete build sheet**: the problem, the dataset (with a link), every phase from setup to deployment, the evaluation protocol, and **what other people actually scored on the same dataset**.
 
 **What changed in this refactor.** Each project used to sit inside a single track (a Titanic notebook is "an ML project"). Real work isn't like that: a churn model is a *data analyst's* cost matrix, a *data scientist's* model, a *data engineer's* clean table and an *ML engineer's* endpoint. So every project file now opens with **§0 — Tracks, roles & prerequisites**:

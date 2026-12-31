@@ -8,6 +8,39 @@
 > A structured, example-driven reference for Data Analysis, Data Science,
 > Machine Learning, Deep Learning, Agentic AI, Data Engineering, and Automation.
 
+## 🚀 Start here
+
+**New here? Three steps:**
+
+1. **Pick your track** in the table in §3 below.
+2. **Open that track's roadmap** — the modules are in order, with the output and time for each.
+3. **Build the projects** — each one has a brief, runnable code, and a checklist.
+
+**Where am I? Where next?** Every main page opens with a *You are here* block:
+the track you are in, what to read before it, and the next link to click.
+Inside a track, the normal path is:
+
+```text
+Track overview (README) → Roadmap → Module 01 → … → Projects
+```
+
+Folders that start with a number (`01-`, `02-`, …) are read in number order.
+
+**Quick links**
+
+| I want to… | Open |
+|---|---|
+| Start as a data analyst | [`data-analysis/`](./data-analysis/) → [Roadmap](./data-analysis/Data_Analysis_Roadmap.md) |
+| Start with Python EDA | [`Data analysis using python/Guides/`](<./Data analysis using python/Guides/>) |
+| Learn the math first | [`data-science/`](./data-science/) |
+| Train models | [`machine-learning/`](./machine-learning/) |
+| Build data pipelines | [`data-engineering/Data_Engineering_Roadmap.md`](./data-engineering/Data_Engineering_Roadmap.md) |
+| Build AI agents | [`agentic-ai/`](./agentic-ai/) |
+| Automate a task | [`automation/`](./automation/) → [Roadmap](./automation/Automation_Roadmap.md) |
+| Pick a project | [`projects/README.md`](./projects/README.md) → [CURRICULUM](./projects/CURRICULUM.md) |
+| Find a course or video | [`Learning Resources/`](<./Learning%20Resources/README.md>) |
+| See who to follow | [Who to follow](https://yosef-ibrahim.github.io/DS-ML-Reference/who-to-follow/) (docs site) |
+
 ## 1. What happened in this repository?
 
 This repository started as a collection of course PDFs, slide decks, notebooks,

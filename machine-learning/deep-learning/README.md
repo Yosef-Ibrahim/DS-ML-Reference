@@ -5,6 +5,10 @@
 **Email:** youssefibrahimelisely@gmail.com  
 **Phone:** 01119834356
 
+> **📍 You are here:** Home → 🟥 Machine Learning → Deep Learning  
+> **🔙 Before you:** [Machine Learning (iti/)](../README.md) — foundations, supervised, evaluation  
+> **▶️ Next step:** [Overview](./overview.md) → [ANN](./ann/README.md) → [CNN](./cnn/README.md)
+
 This directory is a normalized, public-facing home for the Deep Learning material
 from the original training folder. It covers artificial neural networks (ANNs),
 convolutional neural networks (CNNs), and a practical experiment workflow.

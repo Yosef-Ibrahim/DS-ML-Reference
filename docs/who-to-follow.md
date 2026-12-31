@@ -1,5 +1,9 @@
 # Who to follow
 
+> **📍 You are here:** Home → 🎓 Learning Resources → Who to follow  
+> **🔙 Before you:** [Learning Resources](./Learning%20Resources/README.md)  
+> **▶️ Next step:** browse the other [Learning Resources](./Learning%20Resources/README.md) sections
+
 A short list of people worth following if you are learning this material.
 
 ## Machine Learning and Deep Learning
