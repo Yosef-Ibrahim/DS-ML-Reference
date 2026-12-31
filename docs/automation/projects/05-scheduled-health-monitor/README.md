@@ -1,5 +1,10 @@
 # 05 — Scheduled Health Monitor
 
+> **📍 You are here:** Home → 🟧 Automation → Projects → 05 — Scheduled Health Monitor  
+> **🔙 Before you:** [04 — Email Digest Automation](../04-email-digest-automation/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** back to [Projects index](../README.md) → [Projects Curriculum](../../../projects/CURRICULUM.md) for cross-track projects
+
+
 | | |
 |---|---|
 | **Track** | 🟧 Automation |

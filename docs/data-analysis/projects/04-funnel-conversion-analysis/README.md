@@ -1,5 +1,10 @@
 # 04 — Funnel Conversion Analysis (event data)
 
+> **📍 You are here:** Home → 🟦 Data Analysis → Projects → 04 — Funnel Conversion Analysis (event data)  
+> **🔙 Before you:** [03 — A/B Test Analysis (checkout flow)](../03-ab-test-analysis/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [05 — Data Quality Audit](../05-data-quality-audit/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟦 Data Analysis |

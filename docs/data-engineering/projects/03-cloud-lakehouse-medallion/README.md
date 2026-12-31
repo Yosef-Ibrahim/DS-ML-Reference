@@ -1,5 +1,10 @@
 # 03 — Cloud Lakehouse Medallion
 
+> **📍 You are here:** Home → 🟨 Data Engineering → Projects → 03 — Cloud Lakehouse Medallion  
+> **🔙 Before you:** [02 — Realtime Fraud Detection](../02-realtime-fraud-detection/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** back to [Projects index](../README.md) → [Projects Curriculum](../../../projects/CURRICULUM.md) for cross-track projects
+
+
 **Author:** Youssef Ibrahim Mohamed Soliman  
 **GitHub:** https://github.com/Yosef-Ibrahim  
 **Email:** youssefibrahimelisely@gmail.com  

@@ -1,5 +1,10 @@
 # 01 — File Organizer CLI
 
+> **📍 You are here:** Home → 🟧 Automation → Projects → 01 — File Organizer CLI  
+> **🔙 Before you:** [Projects index](../README.md) · start with [Automation Roadmap](../../Automation_Roadmap.md)  
+> **▶️ Next step:** [02 — Price Tracker](../02-price-tracker/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟧 Automation |

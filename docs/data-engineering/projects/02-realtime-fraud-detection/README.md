@@ -1,5 +1,10 @@
 # 02 — Realtime Fraud Detection
 
+> **📍 You are here:** Home → 🟨 Data Engineering → Projects → 02 — Realtime Fraud Detection  
+> **🔙 Before you:** [01 — E-commerce Batch ETL](../01-ecommerce-batch-etl/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [03 — Cloud Lakehouse Medallion](../03-cloud-lakehouse-medallion/README.md)
+
+
 **Author:** Youssef Ibrahim Mohamed Soliman  
 **GitHub:** https://github.com/Yosef-Ibrahim  
 **Email:** youssefibrahimelisely@gmail.com  

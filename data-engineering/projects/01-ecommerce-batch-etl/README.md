@@ -1,5 +1,10 @@
 # 01 — E-commerce Batch ETL
 
+> **📍 You are here:** Home → 🟨 Data Engineering → Projects → 01 — E-commerce Batch ETL  
+> **🔙 Before you:** [Projects index](../README.md) · start with [Data Engineering Roadmap](../../Data_Engineering_Roadmap.md)  
+> **▶️ Next step:** [02 — Realtime Fraud Detection](../02-realtime-fraud-detection/README.md)
+
+
 **Author:** Youssef Ibrahim Mohamed Soliman  
 **GitHub:** https://github.com/Yosef-Ibrahim  
 **Email:** youssefibrahimelisely@gmail.com  

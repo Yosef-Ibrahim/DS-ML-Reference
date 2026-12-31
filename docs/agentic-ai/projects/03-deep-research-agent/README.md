@@ -1,5 +1,10 @@
 # PROJECT: DEEP RESEARCH AGENT (MARKET OPPORTUNITIES)
 
+> **📍 You are here:** Home → 🟪 Agentic AI → Projects → 03 — Deep Research Agent  
+> **🔙 Before you:** [02 — Analysis Agent (ChatBI)](../02-analysis-agent-chatbi/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** back to [Projects index](../README.md) → [Projects Curriculum](../../../projects/CURRICULUM.md) for cross-track projects
+
+
 ## GOAL
 
 Build an AI research assistant that helps a company identify new business opportunities

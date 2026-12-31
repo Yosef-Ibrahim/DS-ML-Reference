@@ -1,5 +1,10 @@
 # 04 — Email Digest Automation
 
+> **📍 You are here:** Home → 🟧 Automation → Projects → 04 — Email Digest Automation  
+> **🔙 Before you:** [03 — Excel Report Generator](../03-excel-report-generator/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [05 — Scheduled Health Monitor](../05-scheduled-health-monitor/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟧 Automation |

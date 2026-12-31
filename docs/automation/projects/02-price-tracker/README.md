@@ -1,5 +1,10 @@
 # 02 — Price Tracker
 
+> **📍 You are here:** Home → 🟧 Automation → Projects → 02 — Price Tracker  
+> **🔙 Before you:** [01 — File Organizer CLI](../01-file-organizer/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [03 — Excel Report Generator](../03-excel-report-generator/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟧 Automation |

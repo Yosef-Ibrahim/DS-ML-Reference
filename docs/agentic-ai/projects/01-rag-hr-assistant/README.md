@@ -1,5 +1,10 @@
 # PROJECT: RAG (HR ASSISTANT)
 
+> **📍 You are here:** Home → 🟪 Agentic AI → Projects → 01 — RAG HR Assistant  
+> **🔙 Before you:** [Projects index](../README.md) · start with [Agentic AI Overview](../../overview.md)  
+> **▶️ Next step:** [02 — Analysis Agent (ChatBI)](../02-analysis-agent-chatbi/README.md)
+
+
 ## GOAL
 
 Build an internal HR chatbot that answers employee questions about company policies.

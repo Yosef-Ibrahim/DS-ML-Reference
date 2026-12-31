@@ -1,5 +1,10 @@
 # 03 — A/B Test Analysis (checkout flow)
 
+> **📍 You are here:** Home → 🟦 Data Analysis → Projects → 03 — A/B Test Analysis (checkout flow)  
+> **🔙 Before you:** [02 — Cohort Retention Analysis](../02-cohort-retention-analysis/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [04 — Funnel Conversion Analysis (event data)](../04-funnel-conversion-analysis/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟦 Data Analysis (statistics) |

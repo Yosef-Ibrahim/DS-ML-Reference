@@ -1,5 +1,10 @@
 # 03 — Excel Report Generator
 
+> **📍 You are here:** Home → 🟧 Automation → Projects → 03 — Excel Report Generator  
+> **🔙 Before you:** [02 — Price Tracker](../02-price-tracker/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [04 — Email Digest Automation](../04-email-digest-automation/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟧 Automation |

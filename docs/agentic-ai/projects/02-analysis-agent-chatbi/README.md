@@ -1,5 +1,10 @@
 # PROJECT: ANALYSIS AGENT (DATA INSIGHTS)
 
+> **📍 You are here:** Home → 🟪 Agentic AI → Projects → 02 — Analysis Agent (ChatBI)  
+> **🔙 Before you:** [01 — RAG HR Assistant](../01-rag-hr-assistant/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [03 — Deep Research Agent](../03-deep-research-agent/README.md)
+
+
 ## GOAL
 
 Build a "ChatBI" tool that connects to a database, runs SQL queries, and provides

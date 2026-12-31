@@ -1,5 +1,10 @@
 # 02 — Cohort Retention Analysis
 
+> **📍 You are here:** Home → 🟦 Data Analysis → Projects → 02 — Cohort Retention Analysis  
+> **🔙 Before you:** [01 — Retail Sales Analysis (SQL + pandas)](../01-retail-sales-analysis/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** [03 — A/B Test Analysis (checkout flow)](../03-ab-test-analysis/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟦 Data Analysis |

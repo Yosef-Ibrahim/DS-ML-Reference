@@ -1,5 +1,10 @@
 # 05 — Data Quality Audit
 
+> **📍 You are here:** Home → 🟦 Data Analysis → Projects → 05 — Data Quality Audit  
+> **🔙 Before you:** [04 — Funnel Conversion Analysis (event data)](../04-funnel-conversion-analysis/README.md) → [Projects index](../README.md)  
+> **▶️ Next step:** back to [Projects index](../README.md) → [Projects Curriculum](../../../projects/CURRICULUM.md) for cross-track projects
+
+
 | | |
 |---|---|
 | **Track** | 🟦 Data Analysis |

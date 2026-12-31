@@ -1,5 +1,10 @@
 # 01 — Retail Sales Analysis (SQL + pandas)
 
+> **📍 You are here:** Home → 🟦 Data Analysis → Projects → 01 — Retail Sales Analysis (SQL + pandas)  
+> **🔙 Before you:** [Projects index](../README.md) · start with [Data Analysis Roadmap](../../Data_Analysis_Roadmap.md)  
+> **▶️ Next step:** [02 — Cohort Retention Analysis](../02-cohort-retention-analysis/README.md)
+
+
 | | |
 |---|---|
 | **Track** | 🟦 Data Analysis |
