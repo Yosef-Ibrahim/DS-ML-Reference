@@ -85,14 +85,19 @@ nav:
           - Data Analysis Projects: data-analysis/projects/README.md
           - 01-retail-sales-analysis:
               - 01 — Retail Sales Analysis (SQL + pandas): data-analysis/projects/01-retail-sales-analysis/README.md
+              - 01 — Results report: data-analysis/projects/01-retail-sales-analysis/reports/results.md
           - 02-cohort-retention-analysis:
               - 02 — Cohort Retention Analysis: data-analysis/projects/02-cohort-retention-analysis/README.md
+              - 02 — Results report: data-analysis/projects/02-cohort-retention-analysis/reports/results.md
           - 03-ab-test-analysis:
               - 03 — A/B Test Analysis (checkout flow): data-analysis/projects/03-ab-test-analysis/README.md
+              - 03 — Results report: data-analysis/projects/03-ab-test-analysis/reports/results.md
           - 04-funnel-conversion-analysis:
               - 04 — Funnel Conversion Analysis (event data): data-analysis/projects/04-funnel-conversion-analysis/README.md
+              - 04 — Results report: data-analysis/projects/04-funnel-conversion-analysis/reports/results.md
           - 05-data-quality-audit:
               - 05 — Data Quality Audit: data-analysis/projects/05-data-quality-audit/README.md
+              - 05 — Quality report: data-analysis/projects/05-data-quality-audit/reports/quality_report.md
   - Learning Resources:
       - 🎓 Learning Resources: Learning Resources/README.md
       - Who to follow: who-to-follow.md
