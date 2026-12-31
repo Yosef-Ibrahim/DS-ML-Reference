@@ -40,6 +40,8 @@ USER_AGENT = (
 BLOCKED_CODES = {403, 429, 999}
 ISSUE_TITLE = "Broken external links (monthly check)"
 ISSUE_LABEL = "link-check"
+# Assigned and mentioned in the issue so GitHub notifies this account.
+ISSUE_OWNER = "Yosef-Ibrahim"
 TIMEOUT = 25
 
 
@@ -161,18 +163,31 @@ def publish_issue(report, broken):
     """Create, update or close the single link-check issue."""
     existing = find_open_issue()
     if broken:
-        body = report + (
-            "\n---\nThe next monthly check updates this issue. "
-            "Close it manually if a link is blocked on purpose."
+        body = (
+            f"@{ISSUE_OWNER} the monthly link check found broken links.\n\n"
+            + report
+            + (
+                "\n---\nThe next monthly check updates this issue. "
+                "Close it manually if a link is blocked on purpose."
+            )
         )
         if existing:
-            github_request("PATCH", f"/issues/{existing['number']}", {"body": body})
+            github_request(
+                "PATCH",
+                f"/issues/{existing['number']}",
+                {"body": body, "assignees": [ISSUE_OWNER]},
+            )
             print(f"Updated issue #{existing['number']}.")
         else:
             issue = github_request(
                 "POST",
                 "/issues",
-                {"title": ISSUE_TITLE, "body": body, "labels": [ISSUE_LABEL]},
+                {
+                    "title": ISSUE_TITLE,
+                    "body": body,
+                    "labels": [ISSUE_LABEL],
+                    "assignees": [ISSUE_OWNER],
+                },
             )
             print(f"Opened issue #{issue['number']}.")
     elif existing:
